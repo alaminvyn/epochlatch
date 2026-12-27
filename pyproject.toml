@@ -1,0 +1,14 @@
+[project]
+name = "epochlatch-verification"
+version = "0.1.0"
+requires-python = ">=3.12,<3.13"
+dependencies = [
+  "genlayer-py==0.19.2",
+  "genlayer-test==0.30.2",
+  "genvm-linter==0.11.1rc2",
+  "pytest==9.0.3",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests/direct"]
+addopts = "--artifacts-dir=.gltest-artifacts"

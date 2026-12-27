@@ -1,0 +1,101 @@
+{
+  "kind": "unsigned-rpc-probes",
+  "sourceSha256": "ec598d4acda7ef353dea28a74dd5b604216dc9acc0691bc3ecc75e81e779a74e",
+  "networks": [
+    {
+      "network": "Bradbury",
+      "rpcUrl": "https://rpc.bradbury.genlayer.com",
+      "expectedChainId": 4221,
+      "chainId": {
+        "data": "0x107d",
+        "cors": "*"
+      },
+      "blockZero": "0x17d89764d4f4f963158fc4c5e8f2cb670c2837740b35f37081c12860c3df97e4",
+      "consensus": "0x0f4F0e05475723790E4a2ed0598370783C300926",
+      "addressManager": "0x0192c6c9482251790965b7136352b26234d81d79",
+      "expectedAddressManager": "0x0192c6c9482251790965b7136352b26234d81d79",
+      "identityConfirmed": true,
+      "dryRun": {
+        "error": "invalid number of parameters, expected 1, got 0"
+      },
+      "quote": {
+        "source": "network-default",
+        "verification": "verified",
+        "depositWei": "3000000000018429",
+        "gasless": false
+      },
+      "schema": null
+    },
+    {
+      "network": "Clarke",
+      "rpcUrl": "https://rpc.clarke.genlayer.com",
+      "expectedChainId": 4221,
+      "chainId": {
+        "data": "0x107d",
+        "cors": "*"
+      },
+      "blockZero": "0x17d89764d4f4f963158fc4c5e8f2cb670c2837740b35f37081c12860c3df97e4",
+      "consensus": "0xa44222E0beDaB12329557499ae6E555b1c9D02ee",
+      "addressManager": "0xa79da7c238905fd0f10298cd579b0733ad1b1d0e",
+      "expectedAddressManager": "0xa79da7c238905fd0f10298cd579b0733ad1b1d0e",
+      "identityConfirmed": true,
+      "dryRun": {
+        "error": "invalid number of parameters, expected 1, got 0"
+      },
+      "quote": {
+        "source": "network-default",
+        "verification": "verified",
+        "depositWei": "3000000000018429",
+        "gasless": false
+      },
+      "schema": null
+    },
+    {
+      "network": "Studionet",
+      "rpcUrl": "https://studio.genlayer.com/api",
+      "expectedChainId": 61999,
+      "chainId": {
+        "data": "0xf22f",
+        "cors": "*"
+      },
+      "blockZero": "0x0000000000000000000000000000000000000000000000000000000000000000",
+      "consensus": "0xb7278A61aa25c888815aFC32Ad3cC52fF24fE575",
+      "addressManager": {
+        "presetConsensus": "0xb7278A61aa25c888815aFC32Ad3cC52fF24fE575"
+      },
+      "expectedAddressManager": null,
+      "identityConfirmed": false,
+      "dryRun": {
+        "data": "00",
+        "cors": "*"
+      },
+      "quote": {
+        "source": "network-default",
+        "verification": "verified",
+        "depositWei": "75000000000018429",
+        "gasless": false
+      },
+      "schema": {
+        "methods": [
+          "accept_checkpoint",
+          "accept_handoff",
+          "complete_task",
+          "create_task",
+          "evaluate_handoff",
+          "get_agent",
+          "get_checkpoint",
+          "get_manifest",
+          "get_pending",
+          "get_proposal",
+          "get_proposal_at",
+          "get_task",
+          "propose_handoff",
+          "protocol",
+          "publish_manifest",
+          "submit_checkpoint"
+        ],
+        "cors": "*"
+      }
+    }
+  ]
+}

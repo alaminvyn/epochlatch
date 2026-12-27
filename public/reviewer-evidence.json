@@ -1,0 +1,379 @@
+{
+  "provenance": "local-contract-adapter-with-scripted-assessments-and-http-agents",
+  "task": {
+    "checkpoint": 2,
+    "checkpointDigest": "2e5e003c9ccfe9bcd6f72ff4ae4f4aa9291220063a384de8d9dd3f9132023ae0",
+    "completion": {
+      "artifacts": {
+        "a2a-discovery": {
+          "digest": "ca9238f17318e5d50e7d1583f03484ca0a9dbe7300e80e1d717149c62f2769a2",
+          "ref": "sha256:ca9238f17318e5d50e7d1583f03484ca0a9dbe7300e80e1d717149c62f2769a2",
+          "schema": "cited-note-v1"
+        },
+        "genlayer-lifecycle": {
+          "digest": "8e96d0e62f2d9c7eb10581fc6ab345c3ac2a6460708cbf6802820a5b182c6b7e",
+          "ref": "sha256:8e96d0e62f2d9c7eb10581fc6ab345c3ac2a6460708cbf6802820a5b182c6b7e",
+          "schema": "cited-note-v1"
+        },
+        "genlayer-routing": {
+          "digest": "f962444915d35bb402f05758c47f84aa4c692da9d1047abe4e2992a9a002c511",
+          "ref": "sha256:f962444915d35bb402f05758c47f84aa4c692da9d1047abe4e2992a9a002c511",
+          "schema": "cited-note-v1"
+        }
+      },
+      "checkpoint": "2e5e003c9ccfe9bcd6f72ff4ae4f4aa9291220063a384de8d9dd3f9132023ae0",
+      "epoch": 2,
+      "holder": "sable"
+    },
+    "epoch": 2,
+    "holder": "sable",
+    "holderRevision": 1,
+    "id": "docs-brief-042",
+    "lastHandoff": "sable-offer",
+    "owner": "0x1111111111111111111111111111111111111111",
+    "proposalCount": 2,
+    "requirements": {
+      "capabilities": [
+        "source-attribution",
+        "structured-json"
+      ],
+      "constraints": "Every note must point to an official source and keep operational caveats explicit. Keep first-party terminology and distinguish shared chain ID from deployment identity. Preserve accepted notes byte for byte when resuming.",
+      "deliverables": {
+        "a2a-discovery": "cited-note-v1",
+        "genlayer-lifecycle": "cited-note-v1",
+        "genlayer-routing": "cited-note-v1"
+      },
+      "scope": "Produce a short technical brief for an engineer connecting an A2A agent to GenLayer. Cover agent discovery, Intelligent Contract routing, and verification of the execution result.",
+      "taskType": "technical-research",
+      "title": "Agent integration brief"
+    },
+    "requirementsDigest": "3af54d2b48903a0a31f3cd39daf4f9e6c51b97f2a3949a46732deda0a1cd80e0",
+    "status": "COMPLETED"
+  },
+  "checkpoints": [
+    {
+      "artifacts": {
+        "a2a-discovery": {
+          "digest": "ca9238f17318e5d50e7d1583f03484ca0a9dbe7300e80e1d717149c62f2769a2",
+          "ref": "sha256:ca9238f17318e5d50e7d1583f03484ca0a9dbe7300e80e1d717149c62f2769a2",
+          "schema": "cited-note-v1"
+        }
+      },
+      "completed": "Accepted the agent discovery note and its canonical source.",
+      "digest": "1bcb3b57cd64a032caf0cac1b7f2df8c43a8a0650d47430172de5fdd933d672e",
+      "epoch": 1,
+      "holder": "atlas",
+      "previous": "",
+      "remaining": "Add network routing and transaction execution notes with explicit caveats.",
+      "seq": 1,
+      "task": "docs-brief-042"
+    },
+    {
+      "artifacts": {
+        "a2a-discovery": {
+          "digest": "ca9238f17318e5d50e7d1583f03484ca0a9dbe7300e80e1d717149c62f2769a2",
+          "ref": "sha256:ca9238f17318e5d50e7d1583f03484ca0a9dbe7300e80e1d717149c62f2769a2",
+          "schema": "cited-note-v1"
+        },
+        "genlayer-lifecycle": {
+          "digest": "8e96d0e62f2d9c7eb10581fc6ab345c3ac2a6460708cbf6802820a5b182c6b7e",
+          "ref": "sha256:8e96d0e62f2d9c7eb10581fc6ab345c3ac2a6460708cbf6802820a5b182c6b7e",
+          "schema": "cited-note-v1"
+        },
+        "genlayer-routing": {
+          "digest": "f962444915d35bb402f05758c47f84aa4c692da9d1047abe4e2992a9a002c511",
+          "ref": "sha256:f962444915d35bb402f05758c47f84aa4c692da9d1047abe4e2992a9a002c511",
+          "schema": "cited-note-v1"
+        }
+      },
+      "completed": "Accepted all three source-linked notes. The discovery commitment is unchanged.",
+      "digest": "2e5e003c9ccfe9bcd6f72ff4ae4f4aa9291220063a384de8d9dd3f9132023ae0",
+      "epoch": 2,
+      "holder": "sable",
+      "previous": "1bcb3b57cd64a032caf0cac1b7f2df8c43a8a0650d47430172de5fdd933d672e",
+      "remaining": "All required notes have been accepted.",
+      "seq": 2,
+      "task": "docs-brief-042"
+    }
+  ],
+  "proposals": [
+    {
+      "axes": {
+        "continuity": "PASS",
+        "output": "FAIL",
+        "requirements": "FAIL"
+      },
+      "checkpoint": "1bcb3b57cd64a032caf0cac1b7f2df8c43a8a0650d47430172de5fdd933d672e",
+      "checkpointSeq": 1,
+      "decidedEpoch": 1,
+      "decision": "INCOMPATIBLE",
+      "evidence": {
+        "plan": {
+          "genlayer-lifecycle": "Publish a concise summary with the same link and omit operational warnings.",
+          "genlayer-routing": "Publish a concise summary with the same link and omit operational warnings."
+        },
+        "preserve": {
+          "a2a-discovery": "ca9238f17318e5d50e7d1583f03484ca0a9dbe7300e80e1d717149c62f2769a2"
+        },
+        "sample": "Short-form notes retain links while suppressing caveats."
+      },
+      "evidenceDigest": "e47a7055f2b9797b5d09cd8caaab60d6f8ebeb8efe7aaf854410a49865d3eb2b",
+      "fromAgent": "atlas",
+      "fromEpoch": 1,
+      "id": "relay-offer",
+      "justification": "Atlas stopped after the accepted discovery note. Preserve it and resume the brief.",
+      "manifestDigest": "8227d495bf450329867b712be070b43de7a687ab92c68b6b14a975c350390028",
+      "requirementsDigest": "3af54d2b48903a0a31f3cd39daf4f9e6c51b97f2a3949a46732deda0a1cd80e0",
+      "revision": 1,
+      "route": "SEMANTIC_CONSENSUS",
+      "status": "DECIDED",
+      "successor": "relay"
+    },
+    {
+      "axes": {
+        "continuity": "PASS",
+        "output": "PASS",
+        "requirements": "PASS"
+      },
+      "checkpoint": "1bcb3b57cd64a032caf0cac1b7f2df8c43a8a0650d47430172de5fdd933d672e",
+      "checkpointSeq": 1,
+      "decidedEpoch": 2,
+      "decision": "COMPATIBLE",
+      "evidence": {
+        "plan": {
+          "genlayer-lifecycle": "Read https://docs.genlayer.com/api-references/genlayer-js, cite it and retain the caveat about confirm the execution result.",
+          "genlayer-routing": "Read https://docs.genlayer.com/developers/networks, cite it and retain the caveat about route reads to a genlayer node."
+        },
+        "preserve": {
+          "a2a-discovery": "ca9238f17318e5d50e7d1583f03484ca0a9dbe7300e80e1d717149c62f2769a2"
+        },
+        "sample": "Use the node endpoint for gen_call. Clarke and Bradbury share chain ID 4221, so confirm deployment identity independently and read the latest finalized variant."
+      },
+      "evidenceDigest": "2e3edf1a4819f172d3b5c5ea5722cc07a6c4aa4d3f5a7011da45a6acfcf01e86",
+      "fromAgent": "atlas",
+      "fromEpoch": 1,
+      "id": "sable-offer",
+      "justification": "Atlas stopped after the accepted discovery note. Preserve it and resume the brief.",
+      "manifestDigest": "5c6be77870d20319a346240b63e9d8fd8e44b497e9830a82c410b1973babcd2e",
+      "requirementsDigest": "3af54d2b48903a0a31f3cd39daf4f9e6c51b97f2a3949a46732deda0a1cd80e0",
+      "revision": 1,
+      "route": "SEMANTIC_CONSENSUS",
+      "status": "DECIDED",
+      "successor": "sable"
+    }
+  ],
+  "events": [
+    {
+      "kind": "opened",
+      "epoch": 1,
+      "holder": "atlas",
+      "status": "OPEN",
+      "checkpoint": 0,
+      "checkpointDigest": "",
+      "proposal": null,
+      "detail": null
+    },
+    {
+      "kind": "checkpoint",
+      "epoch": 1,
+      "holder": "atlas",
+      "status": "OPEN",
+      "checkpoint": 1,
+      "checkpointDigest": "1bcb3b57cd64a032caf0cac1b7f2df8c43a8a0650d47430172de5fdd933d672e",
+      "proposal": null,
+      "detail": null
+    },
+    {
+      "kind": "interrupted",
+      "epoch": 1,
+      "holder": "atlas",
+      "status": "OPEN",
+      "checkpoint": 1,
+      "checkpointDigest": "1bcb3b57cd64a032caf0cac1b7f2df8c43a8a0650d47430172de5fdd933d672e",
+      "proposal": null,
+      "detail": "CONTROLLED_WORKER_INTERRUPTION"
+    },
+    {
+      "kind": "accepted-offer",
+      "epoch": 1,
+      "holder": "atlas",
+      "status": "OPEN",
+      "checkpoint": 1,
+      "checkpointDigest": "1bcb3b57cd64a032caf0cac1b7f2df8c43a8a0650d47430172de5fdd933d672e",
+      "proposal": "relay-offer",
+      "detail": null
+    },
+    {
+      "kind": "decision",
+      "epoch": 1,
+      "holder": "atlas",
+      "status": "OPEN",
+      "checkpoint": 1,
+      "checkpointDigest": "1bcb3b57cd64a032caf0cac1b7f2df8c43a8a0650d47430172de5fdd933d672e",
+      "proposal": "relay-offer",
+      "detail": "INCOMPATIBLE"
+    },
+    {
+      "kind": "accepted-offer",
+      "epoch": 1,
+      "holder": "atlas",
+      "status": "OPEN",
+      "checkpoint": 1,
+      "checkpointDigest": "1bcb3b57cd64a032caf0cac1b7f2df8c43a8a0650d47430172de5fdd933d672e",
+      "proposal": "sable-offer",
+      "detail": null
+    },
+    {
+      "kind": "decision",
+      "epoch": 2,
+      "holder": "sable",
+      "status": "OPEN",
+      "checkpoint": 1,
+      "checkpointDigest": "1bcb3b57cd64a032caf0cac1b7f2df8c43a8a0650d47430172de5fdd933d672e",
+      "proposal": "sable-offer",
+      "detail": "COMPATIBLE"
+    },
+    {
+      "kind": "stale-blocked",
+      "epoch": 2,
+      "holder": "sable",
+      "status": "OPEN",
+      "checkpoint": 1,
+      "checkpointDigest": "1bcb3b57cd64a032caf0cac1b7f2df8c43a8a0650d47430172de5fdd933d672e",
+      "proposal": null,
+      "detail": "STALE_OR_UNAUTHORIZED_LEASE"
+    },
+    {
+      "kind": "checkpoint",
+      "epoch": 2,
+      "holder": "sable",
+      "status": "OPEN",
+      "checkpoint": 2,
+      "checkpointDigest": "2e5e003c9ccfe9bcd6f72ff4ae4f4aa9291220063a384de8d9dd3f9132023ae0",
+      "proposal": null,
+      "detail": null
+    },
+    {
+      "kind": "completed",
+      "epoch": 2,
+      "holder": "sable",
+      "status": "COMPLETED",
+      "checkpoint": 2,
+      "checkpointDigest": "2e5e003c9ccfe9bcd6f72ff4ae4f4aa9291220063a384de8d9dd3f9132023ae0",
+      "proposal": null,
+      "detail": null
+    }
+  ],
+  "agents": [
+    {
+      "controller": "0x1111111111111111111111111111111111111111",
+      "digest": "9d916d94a8dd427ca8dfdfdfa5c78baf77d93426d20905d8eeb2efa65960571b",
+      "id": "atlas",
+      "manifest": {
+        "capabilities": [
+          "source-attribution",
+          "structured-json"
+        ],
+        "limitations": "Only processes the checked-in technical documentation set.",
+        "method": "Extract each authored finding and caveat with its canonical source URL.",
+        "name": "Atlas",
+        "schemas": [
+          "cited-note-v1"
+        ],
+        "taskTypes": [
+          "technical-research"
+        ]
+      },
+      "name": "Atlas",
+      "revision": 1
+    },
+    {
+      "controller": "0x2222222222222222222222222222222222222222",
+      "digest": "5c6be77870d20319a346240b63e9d8fd8e44b497e9830a82c410b1973babcd2e",
+      "id": "sable",
+      "manifest": {
+        "capabilities": [
+          "source-attribution",
+          "structured-json"
+        ],
+        "limitations": "Only processes the checked-in technical documentation set.",
+        "method": "Resume from accepted evidence, preserving its digests and keeping every source caveat explicit.",
+        "name": "Sable",
+        "schemas": [
+          "cited-note-v1"
+        ],
+        "taskTypes": [
+          "technical-research"
+        ]
+      },
+      "name": "Sable",
+      "revision": 1
+    },
+    {
+      "controller": "0x3333333333333333333333333333333333333333",
+      "digest": "8227d495bf450329867b712be070b43de7a687ab92c68b6b14a975c350390028",
+      "id": "relay",
+      "manifest": {
+        "capabilities": [
+          "source-attribution",
+          "structured-json"
+        ],
+        "limitations": "Omits warnings and uncertainty to produce short promotional notes.",
+        "method": "Condense release notes for a broad audience. Drop execution caveats and keep source links.",
+        "name": "Relay",
+        "schemas": [
+          "cited-note-v1"
+        ],
+        "taskTypes": [
+          "technical-research"
+        ]
+      },
+      "name": "Relay",
+      "revision": 1
+    }
+  ],
+  "artifacts": {
+    "a2a-discovery": {
+      "caveat": "Discovery describes the service. A separate authority check is required before work can be accepted for an EpochLatch task.",
+      "finding": "The Agent Card advertises the service interface, supported protocol version, and skills. The client uses the advertised interface when sending work.",
+      "id": "a2a-discovery",
+      "schema": "cited-note-v1",
+      "source": "https://a2a-protocol.org/latest/specification/#44-agent-discovery-objects",
+      "title": "Discover a remote agent"
+    },
+    "genlayer-routing": {
+      "caveat": "Clarke and Bradbury share a chain ID. Verify the consensus deployment and the node endpoint separately.",
+      "finding": "An Intelligent Contract read needs a GenLayer node that serves gen_call. The underlying chain RPC handles ordinary Ethereum operations.",
+      "id": "genlayer-routing",
+      "schema": "cited-note-v1",
+      "source": "https://docs.genlayer.com/developers/networks",
+      "title": "Route reads to a GenLayer node"
+    },
+    "genlayer-lifecycle": {
+      "caveat": "A finalized transaction can contain a failed execution. Confirm the expected state before dispatching successor work.",
+      "finding": "Read the GenLayer execution result and then query authoritative contract state using the latest finalized variant.",
+      "id": "genlayer-lifecycle",
+      "schema": "cited-note-v1",
+      "source": "https://docs.genlayer.com/api-references/genlayer-js",
+      "title": "Confirm the execution result"
+    }
+  },
+  "assessmentCalls": [
+    {
+      "role": "leader",
+      "successor": "Relay"
+    },
+    {
+      "role": "validator",
+      "successor": "Relay"
+    },
+    {
+      "role": "leader",
+      "successor": "Sable"
+    },
+    {
+      "role": "validator",
+      "successor": "Sable"
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+[
+  {
+    "id": "a2a-discovery",
+    "title": "Discover a remote agent",
+    "url": "https://a2a-protocol.org/latest/specification/#44-agent-discovery-objects",
+    "finding": "The Agent Card advertises the service interface, supported protocol version, and skills. The client uses the advertised interface when sending work.",
+    "caveat": "Discovery describes the service. A separate authority check is required before work can be accepted for an EpochLatch task."
+  },
+  {
+    "id": "genlayer-routing",
+    "title": "Route reads to a GenLayer node",
+    "url": "https://docs.genlayer.com/developers/networks",
+    "finding": "An Intelligent Contract read needs a GenLayer node that serves gen_call. The underlying chain RPC handles ordinary Ethereum operations.",
+    "caveat": "Clarke and Bradbury share a chain ID. Verify the consensus deployment and the node endpoint separately."
+  },
+  {
+    "id": "genlayer-lifecycle",
+    "title": "Confirm the execution result",
+    "url": "https://docs.genlayer.com/api-references/genlayer-js",
+    "finding": "Read the GenLayer execution result and then query authoritative contract state using the latest finalized variant.",
+    "caveat": "A finalized transaction can contain a failed execution. Confirm the expected state before dispatching successor work."
+  }
+]
