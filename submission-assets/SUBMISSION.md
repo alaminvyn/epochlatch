@@ -30,4 +30,4 @@ Relay’s offer retains Atlas at epoch 01. Sable’s compatible offer transfers 
 
 **Release metadata**
 
-Public repository, production URL, deployed address, and transaction links are pending approvals. Check live Builder Portal tag labels, field limits, and logo requirements with the owner before submission. Draft length limits are the ones in the project brief.
+[Public repository](https://github.com/alaminvyn/epochlatch) and [production reviewer](https://epochlatch.vercel.app/#reviewer) are available. The deployed contract address and transaction links are pending wallet approvals. Check live Builder Portal tag labels, field limits, and logo requirements with the owner before submission. Draft length limits are the ones in the project brief.

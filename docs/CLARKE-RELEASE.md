@@ -15,3 +15,9 @@ The minimum is two distinct controllers. Use the Atlas wallet for deployment, ta
 The minimum handoff proof is 13 transactions. Including completion gives 16. Both counts assume no retries or appeals and a read-only stale-lease check.
 
 The verified low-preset default deposit was 0.003000000000018429 GEN for a single transaction. Applying that default to this count gives 0.039000000000239577 GEN for 13 transactions or 0.048000000000294864 GEN for 16. This is an illustrative deposit budget. EVM gas is additional, actual fees and refunds vary, and method-specific quotes need the deployed contract and finalized representative state. Each transaction still requires explicit wallet confirmation.
+
+## Public release
+
+- GitHub owner verified as `alaminvyn` (57105473). [Repository](https://github.com/alaminvyn/epochlatch)
+- Vercel authenticated as `alaminvyn` in its personal Hobby scope. The verified prebuilt static output was deployed without a rebuild. The release candidate was `62f2c8b6c5848cc266213fd7ec01ea3b00dbf258` and app sources matched the verified implementation commit. [Deployment](https://vercel.com/alaminvyn/epochlatch/D9hRYgAepQwpSSmnoEpTNfKcUVnR)
+- Public evidence matched the local SHA-256. Anonymous reviewer mode showed epoch 02 on desktop and mobile. [Desktop QA](../artifacts/production-desktop.png) · [Mobile QA](../artifacts/production-mobile.png)

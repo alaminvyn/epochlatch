@@ -1,6 +1,6 @@
 # Deployment runbook
 
-Current status is local-only. Release, signing, and Builder Portal submission have their own approvals.
+GitHub and Vercel publication are complete. Clarke signing and Builder Portal submission still require separate approvals. The production deployment uses the verified prebuilt static output.
 
 ## Approval and identity
 
@@ -34,13 +34,13 @@ Inspect the output and copy a successful reviewed profile to `public/fee-profile
 
 | Evidence | Current value |
 |---|---|
-| Public GitHub and Vercel URLs | Pending approval |
+| Public GitHub and Vercel URLs | [Repository](https://github.com/alaminvyn/epochlatch) and [production reviewer](https://epochlatch.vercel.app/#reviewer) |
 | Committed contract source | `contracts/epochlatch.py` |
 | SHA-256 of source verified by unsigned preflight | `ec598d4acda7ef353dea28a74dd5b604216dc9acc0691bc3ecc75e81e779a74e` |
 | Deployed source SHA-256 and exact source commit | Pending deployment |
 | Consensus identity and network RPC | See [preflight](PREFLIGHT.md) |
 | Deployment, handoff and completion IDs | Pending approval and signer |
 | Outcomes, consensus and finalized readback | Pending execution |
-| Anonymous public desktop and mobile QA | Pending production URL |
+| Anonymous public desktop and mobile QA | Passed on [desktop](../artifacts/production-desktop.png) and [mobile](../artifacts/production-mobile.png) |
 
 Record each write with its method, expected epoch, GenLayer transaction ID, hash if available, explorer link, finalization and execution names, transaction consensus result, semantic decision where relevant, and exact finalized readback. Verify the website anonymously on desktop and mobile. Save the production captures in `artifacts/`. Builder Portal access and submission remain separate from this runbook.

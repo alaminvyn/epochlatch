@@ -1,6 +1,6 @@
 # Submission-readiness audit
 
-**Verdict: HOLD.** Local delivery is complete. Public deployment and signing approvals, network-specific fee measurement, and finalized public consensus evidence are needed for submission. No numerical submission score was assigned.
+**Verdict: HOLD.** Local delivery is complete. Wallet selection and signing approvals, network-specific fee measurement, and finalized public consensus evidence are needed for submission. No numerical submission score was assigned.
 
 | Criterion | Result | Evidence |
 |---|---|---|
@@ -13,7 +13,7 @@
 | Agent integration | PASS | A2A 1.0 JSON-RPC profile, executable local example, and ready-to-configure finalized authority bridge. |
 | Wallet safety and fees | PARTIAL | Live unsigned quotes verified. Browser failure behavior tested locally. Dedicated test-wallet signing, real receipt binding, and method-specific network measurement remain unverified. |
 | UI and accessibility | PASS | Keyboard focus affordances, responsive checks, desktop and mobile Chromium workflows and captures. Scope is a targeted UI check. |
-| Public deployment | FAIL | Public GitHub and production Vercel URLs await approval. No public EpochLatch transaction or readback exists. |
+| Public deployment | PARTIAL | [GitHub](https://github.com/alaminvyn/epochlatch) and [Vercel](https://epochlatch.vercel.app/#reviewer) are public. The reviewer passed anonymous desktop and mobile QA. No public EpochLatch transaction or readback exists. |
 | Reproducibility | PASS | Lockfiles, verified runner pin, executable scripts, test commands, and saved evidence. |
 | Evidence integrity | PASS | Scripted local evidence, unsigned RPC evidence, and pending finalized public evidence are identified by provenance. |
 | Builder Portal submission | NOT APPLICABLE | The brief reserves portal access and submission to the owner. Current portal-specific fields and eligibility await verification. |

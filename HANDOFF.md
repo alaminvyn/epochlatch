@@ -12,7 +12,7 @@
 | Audits | npm and patched Python dependency audits reported zero known advisories. Gitleaks staged scan found zero leaks. |
 | Evidence | [RPC probes](artifacts/preflight.json), [reviewer run](public/reviewer-evidence.json), [QA and audit](docs/VERIFICATION.md), [submission draft](submission-assets/SUBMISSION.md), [PNG](submission-assets/project-logo.png). |
 
-No deployment address, GenLayer transaction ID, official public URL, or deployed source digest has been assigned. The live UI is disabled until a deployment is configured. The saved evidence comes from local HTTP workers and scripted local model assessments. Browser verification of actual wallet signing and receipt binding, network-specific method fees, and finalized testnet outcomes await an approved deployment.
+No contract deployment address, GenLayer transaction ID, or deployed contract source digest has been assigned. The live UI is disabled until a deployment is configured. The saved evidence comes from local HTTP workers and scripted local model assessments. Browser verification of actual wallet signing and receipt binding, network-specific method fees, and finalized testnet outcomes await an approved deployment.
 
 ## Resume
 
@@ -23,4 +23,4 @@ No deployment address, GenLayer transaction ID, official public URL, or deployed
 
 ## Authorized release update
 
-The owner approved GitHub publication as `alaminvyn` (57105473), Vercel project `epochlatch`, and the unsigned Clarke constructor simulation. The simulation passed. See [Clarke evidence and wallet plan](docs/CLARKE-RELEASE.md). Wallet addresses, balance checks, and approvals for signed transactions remain pending.
+GitHub authenticated and published as `alaminvyn` (57105473), and Vercel authenticated the matching personal Hobby scope. The [public repository](https://github.com/alaminvyn/epochlatch) and [production reviewer](https://epochlatch.vercel.app/#reviewer) are live. Anonymous QA passed on desktop and mobile. The approved unsigned Clarke simulation passed. See [Clarke evidence and wallet plan](docs/CLARKE-RELEASE.md). Wallet addresses, balance checks, and approvals for signed transactions remain pending.
