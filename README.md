@@ -43,7 +43,7 @@ The app builds as a static Vercel-compatible Vite deployment. The live view acti
 | [Architecture](docs/ARCHITECTURE.md) | Protocol transitions, equivalence principle, and evidence boundary |
 | [Integration](docs/INTEGRATION.md) | A2A profile, executable example, and finalized authority bridge |
 | [Reviewer guide](docs/REVIEWER.md) | Walkthrough and expected operational outcomes |
-| [Source versions](docs/SOURCE-VERSIONS.md) | Original Clarke source, undeployed patch digest, and evidence scope |
+| [Source versions](docs/SOURCE-VERSIONS.md) | Exact source for the historical and finalized patched Clarke deployments |
 | [Preflight](docs/PREFLIGHT.md) | Network probes, compatibility, and originality |
 | [Verification](docs/VERIFICATION.md) | Quality gate and evidence links |
 | [Security](SECURITY.md) | Authority and operational boundaries |
