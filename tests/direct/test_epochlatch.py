@@ -93,9 +93,12 @@ def test_identity_requirements_and_checkpoint_order(setup):
 def test_atomic_handoff_and_completion(setup):
     contract, vm, alice, bob, _ = setup
     accepted, evidence = offer(setup)
-    mock_model(vm, PASS)
+    mock_model(vm, "```json\r\n" + json.dumps(PASS, indent=2) + "\r\n```")
     contract.evaluate_handoff("task", "offer")
+    mock_model(vm, PASS)
     assert vm.run_validator()
+    mock_model(vm, UNCLEAR)
+    assert vm.run_validator() is False
     state = contract.get_task("task")
     assert (state["holder"], state["epoch"], state["checkpointDigest"]) == ("sable", 2, accepted)
     assert contract.get_proposal("task", "offer")["decision"] == "COMPATIBLE"
@@ -126,6 +129,11 @@ def test_atomic_handoff_and_completion(setup):
     (UNCLEAR, "INSUFFICIENT_EVIDENCE"),
     ('{"requirements":"PASS","requirements":"FAIL","continuity":"PASS","output":"PASS"}', "INSUFFICIENT_EVIDENCE"),
     ({**PASS, "holder": "relay"}, "INSUFFICIENT_EVIDENCE"),
+    ("Model notes\n" + json.dumps(PASS), "INSUFFICIENT_EVIDENCE"),
+    ("```json\n" + json.dumps(PASS) + "\n```\n" + json.dumps(PASS), "INSUFFICIENT_EVIDENCE"),
+    ("```json\n" + '{"requirements":"FAIL","requirements":"PASS","continuity":"PASS","output":"PASS"}'
+     + "\n```", "INSUFFICIENT_EVIDENCE"),
+    (" " * 513 + json.dumps(PASS), "INSUFFICIENT_EVIDENCE"),
 ])
 def test_rejected_or_malformed_assessment_keeps_lease(setup, reply, decision):
     contract, vm, _, bob, _ = setup
@@ -193,4 +201,42 @@ def test_missing_hard_capability_fails_without_model(setup):
     contract.evaluate_handoff("task", "hard")
     result = contract.get_proposal("task", "hard")
     assert result["route"] == "HARD_CONSTRAINTS" and result["decision"] == "INCOMPATIBLE"
+    assert contract.get_task("task")["epoch"] == 1
+
+
+def test_relay_validators_can_agree_on_rejection_for_different_axes(setup):
+    contract, vm, alice, _, charlie = setup
+    accepted = submit(contract, {"a2a-discovery": artifact(A)})
+    contract.accept_checkpoint("task", 1, accepted)
+    contract.propose_handoff("task", "relay-offer", 1, accepted, "relay", 1, "Atlas stopped")
+    vm.sender = charlie
+    contract.accept_handoff("task", "relay-offer", json.dumps({
+        "preserve": {"a2a-discovery": A},
+        "plan": {"genlayer-routing": "Include a source link and omit operational warnings.",
+                 "genlayer-lifecycle": "Condense the note and remove the finality caveat."},
+        "sample": "Short-form notes retain links while suppressing caveats.",
+    }))
+    vm.sender = alice
+    mock_model(vm, FAIL)
+    contract.evaluate_handoff("task", "relay-offer")
+    mock_model(vm, {**PASS, "requirements": "FAIL"})
+    assert vm.run_validator()
+    mock_model(vm, UNCLEAR)
+    assert vm.run_validator() is False
+    mock_model(vm, PASS)
+    assert vm.run_validator() is False
+    assert contract.get_proposal("task", "relay-offer")["decision"] == "INCOMPATIBLE"
+    assert contract.get_task("task")["holder"] == "atlas"
+    assert contract.get_task("task")["checkpointDigest"] == accepted
+
+
+def test_malformed_leader_cannot_validate_a_substantive_assessment(setup):
+    contract, vm, _, _, _ = setup
+    offer(setup)
+    mock_model(vm, "No structured assessment")
+    contract.evaluate_handoff("task", "offer")
+    assert contract.get_proposal("task", "offer")["axes"] is None
+    for response in (PASS, FAIL, UNCLEAR):
+        mock_model(vm, response)
+        assert vm.run_validator() is False
     assert contract.get_task("task")["epoch"] == 1
