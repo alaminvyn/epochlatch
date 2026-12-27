@@ -1,0 +1,27 @@
+{
+  "observedAt": "2026-12-27T13:20:46.534Z",
+  "step": 5,
+  "evmHash": "0x87c49410483bee6387052e09634c037481ccff951e7bab42ae5d5dd0eca951a6",
+  "id": "0x6360946a9eb3c6bd74c946f8d4657d1c6e7cebeb80d4fe59c8179289cc9f5cdf",
+  "contract": "0x67B2687f842bEF1da9752a475ec6E4b1E27C8CC1",
+  "from": "0xd62c747bc929025ea2b337da8dfff8c95d84a265",
+  "nonce": 8,
+  "block": "1260004",
+  "evmStatus": "success",
+  "status": "ACCEPTED",
+  "execution": "FINISHED_WITH_RETURN",
+  "consensus": "MAJORITY_AGREE",
+  "manifestDigest": "5c6be77870d20319a346240b63e9d8fd8e44b497e9830a82c410b1973babcd2e",
+  "sourceSha256": "58de87af75712dbd24c04f48827ac9987d1419c45f4073db4237069d303209eb",
+  "depositWei": "3000000000018429",
+  "gasUsed": "2575969",
+  "effectiveGasPrice": "10000000",
+  "runtimeView": "latest-nonfinal",
+  "sable": {
+    "controller": "0xd62c747bc929025ea2b337da8dfff8c95d84a265",
+    "digest": "5c6be77870d20319a346240b63e9d8fd8e44b497e9830a82c410b1973babcd2e",
+    "id": "sable",
+    "name": "Sable",
+    "revision": 1
+  }
+}

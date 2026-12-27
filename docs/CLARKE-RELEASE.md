@@ -1,4 +1,6 @@
-# Clarke release checkpoint
+# Original Clarke release checkpoint
+
+This is a historical preparation record. See the [finalized patched verification](VERIFICATION.md) for the current deployment and task outcome.
 
 The verified official Clarke SDK endpoint accepted the owner-approved unsigned constructor simulation and returned status 0 on GenVM v0.4.0-rc1. Chain ID, genesis hash, and AddressManager were checked before sending the scanned contract source. [Unsigned evidence](../artifacts/clarke-unsigned.json)
 

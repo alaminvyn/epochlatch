@@ -1,0 +1,116 @@
+{
+  "observedAt": "2026-12-27T13:53:00.106Z",
+  "step": 13,
+  "evmHash": "0xaf58857507e7d400bd70774b4cca43040ff79da709ae400c7996608bddff0160",
+  "id": "0x9609aa021d5ba84d737d16a51fa27cbae283198cd1ab5b73a33fa14481c38274",
+  "contract": "0x67B2687f842bEF1da9752a475ec6E4b1E27C8CC1",
+  "from": "0xf6dbf59ccaa56d044c3e7bb72a136b96c277d52b",
+  "nonce": 89,
+  "block": "1260869",
+  "evmStatus": "success",
+  "status": "ACCEPTED",
+  "execution": "FINISHED_WITH_RETURN",
+  "consensus": "MAJORITY_AGREE",
+  "checkpointDigest": "1bcb3b57cd64a032caf0cac1b7f2df8c43a8a0650d47430172de5fdd933d672e",
+  "artifactDigest": "ca9238f17318e5d50e7d1583f03484ca0a9dbe7300e80e1d717149c62f2769a2",
+  "sourceSha256": "58de87af75712dbd24c04f48827ac9987d1419c45f4073db4237069d303209eb",
+  "depositWei": "3000000000018429",
+  "gasUsed": "2451027",
+  "effectiveGasPrice": "10000000",
+  "lifecycle": {
+    "storedStatus": "Accepted",
+    "storedStatusCode": 5,
+    "projectedStatus": "Accepted",
+    "projectedStatusCode": 5,
+    "resolutionAction": "NoOp",
+    "resolutionActionCode": 0,
+    "resolutionSource": "FullReveal",
+    "resolutionSourceCode": 6,
+    "decisionId": "1",
+    "decisionActive": true,
+    "evaluatedAt": 1798379576,
+    "executionGeneration": "1"
+  },
+  "appealDeadlineUtc": "2026-12-27T14:22:49.000Z",
+  "runtimeView": "latest-nonfinal",
+  "task": {
+    "checkpoint": 1,
+    "checkpointDigest": "1bcb3b57cd64a032caf0cac1b7f2df8c43a8a0650d47430172de5fdd933d672e",
+    "completion": null,
+    "epoch": 2,
+    "holder": "sable",
+    "holderRevision": 1,
+    "id": "docs-brief-042",
+    "lastHandoff": "sable-continuity-v2",
+    "owner": "0xf6dbf59ccaa56d044c3e7bb72a136b96c277d52b",
+    "proposalCount": 2,
+    "requirements": {
+      "capabilities": [
+        "source-attribution",
+        "structured-json"
+      ],
+      "constraints": "Every note must point to an official source and keep operational caveats explicit. Keep first-party terminology and distinguish shared chain ID from deployment identity. Preserve accepted notes byte for byte when resuming.",
+      "deliverables": {
+        "a2a-discovery": "cited-note-v1",
+        "genlayer-lifecycle": "cited-note-v1",
+        "genlayer-routing": "cited-note-v1"
+      },
+      "scope": "Produce a short technical brief for an engineer connecting an A2A agent to GenLayer. Cover agent discovery, Intelligent Contract routing, and verification of the execution result.",
+      "taskType": "technical-research",
+      "title": "Agent integration brief"
+    },
+    "requirementsDigest": "3af54d2b48903a0a31f3cd39daf4f9e6c51b97f2a3949a46732deda0a1cd80e0",
+    "status": "OPEN"
+  },
+  "offer": {
+    "axes": {
+      "continuity": "PASS",
+      "output": "PASS",
+      "requirements": "PASS"
+    },
+    "checkpoint": "1bcb3b57cd64a032caf0cac1b7f2df8c43a8a0650d47430172de5fdd933d672e",
+    "checkpointSeq": 1,
+    "decidedEpoch": 2,
+    "decision": "COMPATIBLE",
+    "evidence": {
+      "plan": {
+        "genlayer-lifecycle": "Produce one cited-note-v1 JSON note for the same engineer. Cite https://docs.genlayer.com/api-references/genlayer-js. Check successful execution separately from finalization, then read get_task with latest-final. Keep the warning that a finalized transaction may have failed. Preserve the existing discovery artifact and its exact digest without regenerating it.",
+        "genlayer-routing": "Produce one cited-note-v1 JSON note for the integrating engineer. Cite https://docs.genlayer.com/developers/networks. Explain that gen_call needs an Intelligent Contract node and that EVM operations use the L2 RPC. State explicitly that Clarke and Bradbury share chain ID 4221, and verify the Clarke AddressManager and consensus deployment."
+      },
+      "preserve": {
+        "a2a-discovery": "ca9238f17318e5d50e7d1583f03484ca0a9dbe7300e80e1d717149c62f2769a2"
+      },
+      "sample": "Illustrative continuation, not submitted output. Routing note: Use the Clarke Intelligent Contract RPC for gen_call, and the L2 endpoint for ordinary EVM operations. Chain ID 4221 is shared, so check the Clarke AddressManager independently. Source: https://docs.genlayer.com/developers/networks. Lifecycle note: Check FINISHED_WITH_RETURN and then verify the expected state with latest-final. A finalized failure is possible and must not be treated as success. Source: https://docs.genlayer.com/api-references/genlayer-js. The previous discovery note is already accepted, its commitment stays byte for byte unchanged, and only the routing and lifecycle notes remain."
+    },
+    "evidenceDigest": "c4e23b505058e4be6ea4da8681015a417419c475b3908429d71740f201713fb2",
+    "fromAgent": "atlas",
+    "fromEpoch": 1,
+    "id": "sable-continuity-v2",
+    "justification": "Clarified continuation of the accepted discovery note. Keep its exact digest and produce the remaining routing and lifecycle notes with explicit operational caveats and source links.",
+    "manifestDigest": "5c6be77870d20319a346240b63e9d8fd8e44b497e9830a82c410b1973babcd2e",
+    "requirementsDigest": "3af54d2b48903a0a31f3cd39daf4f9e6c51b97f2a3949a46732deda0a1cd80e0",
+    "revision": 1,
+    "route": "SEMANTIC_CONSENSUS",
+    "status": "DECIDED",
+    "successor": "sable"
+  },
+  "checkpoint": {
+    "artifacts": {
+      "a2a-discovery": {
+        "digest": "ca9238f17318e5d50e7d1583f03484ca0a9dbe7300e80e1d717149c62f2769a2",
+        "ref": "sha256:ca9238f17318e5d50e7d1583f03484ca0a9dbe7300e80e1d717149c62f2769a2",
+        "schema": "cited-note-v1"
+      }
+    },
+    "completed": "Accepted the agent discovery note and its canonical source.",
+    "digest": "1bcb3b57cd64a032caf0cac1b7f2df8c43a8a0650d47430172de5fdd933d672e",
+    "epoch": 1,
+    "holder": "atlas",
+    "previous": "",
+    "remaining": "Add network routing and transaction execution notes with explicit caveats.",
+    "seq": 1,
+    "task": "docs-brief-042"
+  },
+  "validators": "5",
+  "leaderOnly": false
+}

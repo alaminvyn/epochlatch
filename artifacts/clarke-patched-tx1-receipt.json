@@ -1,0 +1,20 @@
+{
+  "observedAt": "2026-12-27T12:38:41.693Z",
+  "step": 1,
+  "evmHash": "0x72706b9ebd7634a4dac645f502ccff6b09ffaafad8a38b02c2fceddf849dd89f",
+  "id": "0xf112b07837c39b1071fe44c82b4d73f5a211155bda041e0b69c8f54f3a83d993",
+  "contract": "0x67B2687f842bEF1da9752a475ec6E4b1E27C8CC1",
+  "from": "0xf6dbf59ccaa56d044c3e7bb72a136b96c277d52b",
+  "nonce": 80,
+  "block": "1259847",
+  "evmStatus": "success",
+  "status": "ACCEPTED",
+  "execution": "FINISHED_WITH_RETURN",
+  "consensus": "MAJORITY_AGREE",
+  "sourceSha256": "58de87af75712dbd24c04f48827ac9987d1419c45f4073db4237069d303209eb",
+  "depositWei": "3000000000018429",
+  "gasUsed": "16836442",
+  "effectiveGasPrice": "10000000",
+  "protocol": "epochlatch/1",
+  "runtimeView": "latest-nonfinal"
+}

@@ -1,6 +1,6 @@
 # Clarke semantic consensus diagnosis
 
-The deployed source at `0xBF44d2db8A7805F479781A8eAD196cc4BE5085cD` matched SHA-256 `ec598d4acda7ef353dea28a74dd5b604216dc9acc0691bc3ecc75e81e779a74e`. The original bytes are preserved at `97176cb5bc637b7a6c80024fdcb9b0d112545ca4:contracts/epochlatch.py`. The worktree patch is local and has not been deployed.
+The deployed source at `0xBF44d2db8A7805F479781A8eAD196cc4BE5085cD` matched SHA-256 `ec598d4acda7ef353dea28a74dd5b604216dc9acc0691bc3ecc75e81e779a74e`. The original bytes are preserved at `97176cb5bc637b7a6c80024fdcb9b0d112545ca4:contracts/epochlatch.py`. This diagnosis records the original deployment and pre-deployment testing. The local patch was subsequently deployed at a new Clarke address and all 16 transactions finalized. [Current source and evidence](SOURCE-VERSIONS.md)
 
 ## What Clarke recorded
 

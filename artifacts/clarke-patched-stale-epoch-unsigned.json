@@ -1,0 +1,14 @@
+{
+  "checkedAt": "2026-12-27T14:50:58.465Z",
+  "contract": "0x67B2687f842bEF1da9752a475ec6E4b1E27C8CC1",
+  "task": "docs-brief-042",
+  "method": "complete_task",
+  "requestedEpoch": 1,
+  "finalizedEpoch": 2,
+  "httpStatus": 200,
+  "rpcCode": -32000,
+  "executionStatus": null,
+  "explicitReason": null,
+  "rejected": true,
+  "signed": false
+}

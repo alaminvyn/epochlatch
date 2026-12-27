@@ -1,0 +1,369 @@
+{
+  "checkedAt": "2026-12-27T15:29:30.115Z",
+  "block": "1262137",
+  "contract": "0x67B2687f842bEF1da9752a475ec6E4b1E27C8CC1",
+  "sourceSha256": "58de87af75712dbd24c04f48827ac9987d1419c45f4073db4237069d303209eb",
+  "lifecycle": [
+    {
+      "step": 1,
+      "id": "0xf112b07837c39b1071fe44c82b4d73f5a211155bda041e0b69c8f54f3a83d993",
+      "evmHash": "0x72706b9ebd7634a4dac645f502ccff6b09ffaafad8a38b02c2fceddf849dd89f",
+      "storedStatus": 7,
+      "action": 0,
+      "status": "FINALIZED",
+      "execution": "FINISHED_WITH_RETURN",
+      "consensus": "MAJORITY_AGREE",
+      "executionEvidence": "verified original receipt",
+      "generation": "1",
+      "recipient": "0x67B2687f842bEF1da9752a475ec6E4b1E27C8CC1"
+    },
+    {
+      "step": 2,
+      "id": "0x988b8f1c1da35ff8ed3a0ad17329ebf4fc1668cf22a9ef2f2a4fafffe0b1d0c2",
+      "evmHash": "0x3417af0f33bf3815eb56c424cb3c7d9907ec55f213b297ee2ed2cfa7757f7c61",
+      "storedStatus": 7,
+      "action": 0,
+      "status": "FINALIZED",
+      "execution": "FINISHED_WITH_RETURN",
+      "consensus": "MAJORITY_AGREE",
+      "executionEvidence": "verified original receipt",
+      "generation": "1",
+      "recipient": "0x67B2687f842bEF1da9752a475ec6E4b1E27C8CC1"
+    },
+    {
+      "step": 3,
+      "id": "0xfa045fd3ce5b3fc59d71874b90b1ea6b7453ed7b2e62c1c5639043ea32c40975",
+      "evmHash": "0x424de99d3bef74a06705b4ec3c42e2a8b661cadcecd6a16e2cb027dedf4bf3d7",
+      "storedStatus": 7,
+      "action": 0,
+      "status": "FINALIZED",
+      "execution": "FINISHED_WITH_RETURN",
+      "consensus": "MAJORITY_AGREE",
+      "executionEvidence": "verified original receipt",
+      "generation": "1",
+      "recipient": "0x67B2687f842bEF1da9752a475ec6E4b1E27C8CC1"
+    },
+    {
+      "step": 4,
+      "id": "0xbaf1f2ff21a3e213d12637692c2291fbd4500245307f6fcf85f4b2881a3bfd99",
+      "evmHash": "0x63890cf2008cbf8c324e93a319bd7b005651f082f8b755b2fc093478fc079f58",
+      "storedStatus": 7,
+      "action": 0,
+      "status": "FINALIZED",
+      "execution": "FINISHED_WITH_RETURN",
+      "consensus": "MAJORITY_AGREE",
+      "executionEvidence": "verified original receipt",
+      "generation": "1",
+      "recipient": "0x67B2687f842bEF1da9752a475ec6E4b1E27C8CC1"
+    },
+    {
+      "step": 5,
+      "id": "0x6360946a9eb3c6bd74c946f8d4657d1c6e7cebeb80d4fe59c8179289cc9f5cdf",
+      "evmHash": "0x87c49410483bee6387052e09634c037481ccff951e7bab42ae5d5dd0eca951a6",
+      "storedStatus": 7,
+      "action": 0,
+      "status": "FINALIZED",
+      "execution": "FINISHED_WITH_RETURN",
+      "consensus": "MAJORITY_AGREE",
+      "executionEvidence": "verified original receipt",
+      "generation": "1",
+      "recipient": "0x67B2687f842bEF1da9752a475ec6E4b1E27C8CC1"
+    },
+    {
+      "step": 6,
+      "id": "0xc30d913e87274d47997231645472021f75a4f2ec22393e70ade6cf0bbfd5d582",
+      "evmHash": "0x5c5927ab24a47ad25fb43d13e8ced35aadb9f128e19da56b16299ea18ee6bfde",
+      "storedStatus": 7,
+      "action": 0,
+      "status": "FINALIZED",
+      "execution": "FINISHED_WITH_RETURN",
+      "consensus": "MAJORITY_AGREE",
+      "executionEvidence": "verified original receipt",
+      "generation": "1",
+      "recipient": "0x67B2687f842bEF1da9752a475ec6E4b1E27C8CC1"
+    },
+    {
+      "step": 7,
+      "id": "0xd2a126617b9123c8869c569bf46a0afdff983b35ae9a0d122cfa2cd1d1092b0e",
+      "evmHash": "0x8e19f770692823877968ae984346967e1958b004db00a9e8a4cbe4f4b278b9fd",
+      "storedStatus": 7,
+      "action": 0,
+      "status": "FINALIZED",
+      "execution": "FINISHED_WITH_RETURN",
+      "consensus": "MAJORITY_AGREE",
+      "executionEvidence": "verified original receipt",
+      "generation": "1",
+      "recipient": "0x67B2687f842bEF1da9752a475ec6E4b1E27C8CC1"
+    },
+    {
+      "step": 8,
+      "id": "0x5686e5277c7e4512657152dd73efb8a6aa560c83b649051abffaccf729ab3624",
+      "evmHash": "0x55711ed6797dc181a501e39531f317895315be59a89dcf6c4eae50bf0719183e",
+      "storedStatus": 7,
+      "action": 0,
+      "status": "FINALIZED",
+      "execution": "FINISHED_WITH_RETURN",
+      "consensus": "MAJORITY_AGREE",
+      "executionEvidence": "verified original receipt",
+      "generation": "1",
+      "recipient": "0x67B2687f842bEF1da9752a475ec6E4b1E27C8CC1"
+    },
+    {
+      "step": 9,
+      "id": "0x414416ed5ed013475688d3a94e8e9d14387c7e6d4b1faa7cc8a5524dc4c7431e",
+      "evmHash": "0x39d6a1d46ab41793e33d5cb62b56b4d5252995f3c07ed296315b6ce34f31d5bf",
+      "storedStatus": 7,
+      "action": 0,
+      "status": "FINALIZED",
+      "execution": "FINISHED_WITH_RETURN",
+      "consensus": "MAJORITY_AGREE",
+      "executionEvidence": "verified original receipt",
+      "generation": "1",
+      "recipient": "0x67B2687f842bEF1da9752a475ec6E4b1E27C8CC1"
+    },
+    {
+      "step": 10,
+      "id": "0xfd776be1c3688496936567d47063ac807e23608cf4593cdab06dbf23cfce5a43",
+      "evmHash": "0x6404ddca48ab7accd87634fa07612fb378bd08931156f5728c9d865fe6a8cb67",
+      "storedStatus": 7,
+      "action": 0,
+      "status": "FINALIZED",
+      "execution": "FINISHED_WITH_RETURN",
+      "consensus": "MAJORITY_AGREE",
+      "executionEvidence": "verified original receipt",
+      "generation": "1",
+      "recipient": "0x67B2687f842bEF1da9752a475ec6E4b1E27C8CC1"
+    },
+    {
+      "step": 11,
+      "id": "0xaa60085ec28e21cd8eee405f8e8e7abf6a00314001f136c82c7e3513a6928bc4",
+      "evmHash": "0xdc0f1c6fa3a2ea1a4462adc98ac8e946e5bda20407dbe8140daf22264537ccb8",
+      "storedStatus": 7,
+      "action": 0,
+      "status": "FINALIZED",
+      "execution": "FINISHED_WITH_RETURN",
+      "consensus": "MAJORITY_AGREE",
+      "executionEvidence": "verified original receipt",
+      "generation": "1",
+      "recipient": "0x67B2687f842bEF1da9752a475ec6E4b1E27C8CC1"
+    },
+    {
+      "step": 12,
+      "id": "0x7c08c63a7ee019bceec6a26103d5a73d5882101ef71c66fc8589c4f5fbe93537",
+      "evmHash": "0xb28140d61e361c9e863cd78d2cfac70dac5a96c31a12232d9cbd58f6751e2667",
+      "storedStatus": 7,
+      "action": 0,
+      "status": "FINALIZED",
+      "execution": "FINISHED_WITH_RETURN",
+      "consensus": "MAJORITY_AGREE",
+      "executionEvidence": "verified original receipt",
+      "generation": "1",
+      "recipient": "0x67B2687f842bEF1da9752a475ec6E4b1E27C8CC1"
+    },
+    {
+      "step": 13,
+      "id": "0x9609aa021d5ba84d737d16a51fa27cbae283198cd1ab5b73a33fa14481c38274",
+      "evmHash": "0xaf58857507e7d400bd70774b4cca43040ff79da709ae400c7996608bddff0160",
+      "storedStatus": 7,
+      "action": 0,
+      "status": "FINALIZED",
+      "execution": "FINISHED_WITH_RETURN",
+      "consensus": "MAJORITY_AGREE",
+      "executionEvidence": "verified original receipt",
+      "generation": "1",
+      "recipient": "0x67B2687f842bEF1da9752a475ec6E4b1E27C8CC1"
+    },
+    {
+      "step": 14,
+      "id": "0xaac39a0ba953651b5f0dbf00e8191a4aeccf0e70e5b817953c6d5e9c298bbac7",
+      "storedStatus": 7,
+      "action": 0,
+      "decisionActive": false,
+      "decisionId": "1",
+      "generation": "1",
+      "execution": "FINISHED_WITH_RETURN",
+      "consensus": "MAJORITY_AGREE"
+    },
+    {
+      "step": 15,
+      "id": "0x2dc5ed0530d86eef733be998e8131571c4385ee3cb3340acb88b7eb0649fa4f4",
+      "storedStatus": 7,
+      "action": 0,
+      "decisionActive": false,
+      "decisionId": "1",
+      "generation": "1",
+      "execution": "FINISHED_WITH_RETURN",
+      "consensus": "MAJORITY_AGREE"
+    },
+    {
+      "step": 16,
+      "id": "0xc6ea6e07613be70cc36aa7a968f0cfdac1b4100e91314541973365e9205f98cd",
+      "storedStatus": 7,
+      "action": 0,
+      "decisionActive": false,
+      "decisionId": "1",
+      "generation": "1",
+      "execution": "FINISHED_WITH_RETURN",
+      "consensus": "MAJORITY_AGREE"
+    }
+  ],
+  "runtimeView": "latest-final",
+  "task": {
+    "checkpoint": 2,
+    "checkpointDigest": "2e5e003c9ccfe9bcd6f72ff4ae4f4aa9291220063a384de8d9dd3f9132023ae0",
+    "completion": {
+      "artifacts": {
+        "a2a-discovery": {
+          "digest": "ca9238f17318e5d50e7d1583f03484ca0a9dbe7300e80e1d717149c62f2769a2",
+          "ref": "sha256:ca9238f17318e5d50e7d1583f03484ca0a9dbe7300e80e1d717149c62f2769a2",
+          "schema": "cited-note-v1"
+        },
+        "genlayer-lifecycle": {
+          "digest": "8e96d0e62f2d9c7eb10581fc6ab345c3ac2a6460708cbf6802820a5b182c6b7e",
+          "ref": "sha256:8e96d0e62f2d9c7eb10581fc6ab345c3ac2a6460708cbf6802820a5b182c6b7e",
+          "schema": "cited-note-v1"
+        },
+        "genlayer-routing": {
+          "digest": "f962444915d35bb402f05758c47f84aa4c692da9d1047abe4e2992a9a002c511",
+          "ref": "sha256:f962444915d35bb402f05758c47f84aa4c692da9d1047abe4e2992a9a002c511",
+          "schema": "cited-note-v1"
+        }
+      },
+      "checkpoint": "2e5e003c9ccfe9bcd6f72ff4ae4f4aa9291220063a384de8d9dd3f9132023ae0",
+      "epoch": 2,
+      "holder": "sable"
+    },
+    "epoch": 2,
+    "holder": "sable",
+    "holderRevision": 1,
+    "id": "docs-brief-042",
+    "lastHandoff": "sable-continuity-v2",
+    "owner": "0xf6dbf59ccaa56d044c3e7bb72a136b96c277d52b",
+    "proposalCount": 2,
+    "requirements": {
+      "capabilities": [
+        "source-attribution",
+        "structured-json"
+      ],
+      "constraints": "Every note must point to an official source and keep operational caveats explicit. Keep first-party terminology and distinguish shared chain ID from deployment identity. Preserve accepted notes byte for byte when resuming.",
+      "deliverables": {
+        "a2a-discovery": "cited-note-v1",
+        "genlayer-lifecycle": "cited-note-v1",
+        "genlayer-routing": "cited-note-v1"
+      },
+      "scope": "Produce a short technical brief for an engineer connecting an A2A agent to GenLayer. Cover agent discovery, Intelligent Contract routing, and verification of the execution result.",
+      "taskType": "technical-research",
+      "title": "Agent integration brief"
+    },
+    "requirementsDigest": "3af54d2b48903a0a31f3cd39daf4f9e6c51b97f2a3949a46732deda0a1cd80e0",
+    "status": "COMPLETED"
+  },
+  "checkpoint1": {
+    "artifacts": {
+      "a2a-discovery": {
+        "digest": "ca9238f17318e5d50e7d1583f03484ca0a9dbe7300e80e1d717149c62f2769a2",
+        "ref": "sha256:ca9238f17318e5d50e7d1583f03484ca0a9dbe7300e80e1d717149c62f2769a2",
+        "schema": "cited-note-v1"
+      }
+    },
+    "completed": "Accepted the agent discovery note and its canonical source.",
+    "digest": "1bcb3b57cd64a032caf0cac1b7f2df8c43a8a0650d47430172de5fdd933d672e",
+    "epoch": 1,
+    "holder": "atlas",
+    "previous": "",
+    "remaining": "Add network routing and transaction execution notes with explicit caveats.",
+    "seq": 1,
+    "task": "docs-brief-042"
+  },
+  "checkpoint2": {
+    "artifacts": {
+      "a2a-discovery": {
+        "digest": "ca9238f17318e5d50e7d1583f03484ca0a9dbe7300e80e1d717149c62f2769a2",
+        "ref": "sha256:ca9238f17318e5d50e7d1583f03484ca0a9dbe7300e80e1d717149c62f2769a2",
+        "schema": "cited-note-v1"
+      },
+      "genlayer-lifecycle": {
+        "digest": "8e96d0e62f2d9c7eb10581fc6ab345c3ac2a6460708cbf6802820a5b182c6b7e",
+        "ref": "sha256:8e96d0e62f2d9c7eb10581fc6ab345c3ac2a6460708cbf6802820a5b182c6b7e",
+        "schema": "cited-note-v1"
+      },
+      "genlayer-routing": {
+        "digest": "f962444915d35bb402f05758c47f84aa4c692da9d1047abe4e2992a9a002c511",
+        "ref": "sha256:f962444915d35bb402f05758c47f84aa4c692da9d1047abe4e2992a9a002c511",
+        "schema": "cited-note-v1"
+      }
+    },
+    "completed": "Accepted all three source-linked notes. The discovery commitment is unchanged.",
+    "digest": "2e5e003c9ccfe9bcd6f72ff4ae4f4aa9291220063a384de8d9dd3f9132023ae0",
+    "epoch": 2,
+    "holder": "sable",
+    "previous": "1bcb3b57cd64a032caf0cac1b7f2df8c43a8a0650d47430172de5fdd933d672e",
+    "remaining": "All required notes have been accepted.",
+    "seq": 2,
+    "task": "docs-brief-042"
+  },
+  "relay": {
+    "axes": {
+      "continuity": "PASS",
+      "output": "FAIL",
+      "requirements": "FAIL"
+    },
+    "checkpoint": "1bcb3b57cd64a032caf0cac1b7f2df8c43a8a0650d47430172de5fdd933d672e",
+    "checkpointSeq": 1,
+    "decidedEpoch": 1,
+    "decision": "INCOMPATIBLE",
+    "evidence": {
+      "plan": {
+        "genlayer-lifecycle": "Publish a concise summary with the same link and omit operational warnings.",
+        "genlayer-routing": "Publish a concise summary with the same link and omit operational warnings."
+      },
+      "preserve": {
+        "a2a-discovery": "ca9238f17318e5d50e7d1583f03484ca0a9dbe7300e80e1d717149c62f2769a2"
+      },
+      "sample": "Short-form notes retain links while suppressing caveats."
+    },
+    "evidenceDigest": "e47a7055f2b9797b5d09cd8caaab60d6f8ebeb8efe7aaf854410a49865d3eb2b",
+    "fromAgent": "atlas",
+    "fromEpoch": 1,
+    "id": "relay-offer",
+    "justification": "Atlas stopped after the accepted discovery note. Preserve it and resume the brief.",
+    "manifestDigest": "8227d495bf450329867b712be070b43de7a687ab92c68b6b14a975c350390028",
+    "requirementsDigest": "3af54d2b48903a0a31f3cd39daf4f9e6c51b97f2a3949a46732deda0a1cd80e0",
+    "revision": 1,
+    "route": "SEMANTIC_CONSENSUS",
+    "status": "DECIDED",
+    "successor": "relay"
+  },
+  "sable": {
+    "axes": {
+      "continuity": "PASS",
+      "output": "PASS",
+      "requirements": "PASS"
+    },
+    "checkpoint": "1bcb3b57cd64a032caf0cac1b7f2df8c43a8a0650d47430172de5fdd933d672e",
+    "checkpointSeq": 1,
+    "decidedEpoch": 2,
+    "decision": "COMPATIBLE",
+    "evidence": {
+      "plan": {
+        "genlayer-lifecycle": "Produce one cited-note-v1 JSON note for the same engineer. Cite https://docs.genlayer.com/api-references/genlayer-js. Check successful execution separately from finalization, then read get_task with latest-final. Keep the warning that a finalized transaction may have failed. Preserve the existing discovery artifact and its exact digest without regenerating it.",
+        "genlayer-routing": "Produce one cited-note-v1 JSON note for the integrating engineer. Cite https://docs.genlayer.com/developers/networks. Explain that gen_call needs an Intelligent Contract node and that EVM operations use the L2 RPC. State explicitly that Clarke and Bradbury share chain ID 4221, and verify the Clarke AddressManager and consensus deployment."
+      },
+      "preserve": {
+        "a2a-discovery": "ca9238f17318e5d50e7d1583f03484ca0a9dbe7300e80e1d717149c62f2769a2"
+      },
+      "sample": "Illustrative continuation, not submitted output. Routing note: Use the Clarke Intelligent Contract RPC for gen_call, and the L2 endpoint for ordinary EVM operations. Chain ID 4221 is shared, so check the Clarke AddressManager independently. Source: https://docs.genlayer.com/developers/networks. Lifecycle note: Check FINISHED_WITH_RETURN and then verify the expected state with latest-final. A finalized failure is possible and must not be treated as success. Source: https://docs.genlayer.com/api-references/genlayer-js. The previous discovery note is already accepted, its commitment stays byte for byte unchanged, and only the routing and lifecycle notes remain."
+    },
+    "evidenceDigest": "c4e23b505058e4be6ea4da8681015a417419c475b3908429d71740f201713fb2",
+    "fromAgent": "atlas",
+    "fromEpoch": 1,
+    "id": "sable-continuity-v2",
+    "justification": "Clarified continuation of the accepted discovery note. Keep its exact digest and produce the remaining routing and lifecycle notes with explicit operational caveats and source links.",
+    "manifestDigest": "5c6be77870d20319a346240b63e9d8fd8e44b497e9830a82c410b1973babcd2e",
+    "requirementsDigest": "3af54d2b48903a0a31f3cd39daf4f9e6c51b97f2a3949a46732deda0a1cd80e0",
+    "revision": 1,
+    "route": "SEMANTIC_CONSENSUS",
+    "status": "DECIDED",
+    "successor": "sable"
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "checkedAt": "2026-12-27T15:39:21.552Z",
+  "block": "1262269",
+  "contract": "0x67B2687f842bEF1da9752a475ec6E4b1E27C8CC1",
+  "sourceSha256": "58de87af75712dbd24c04f48827ac9987d1419c45f4073db4237069d303209eb",
+  "receiptCount": 16,
+  "verifiedEvidenceHashes": 21,
+  "status": "COMPLETED",
+  "holder": "sable",
+  "epoch": 2,
+  "checkpoint": "2e5e003c9ccfe9bcd6f72ff4ae4f4aa9291220063a384de8d9dd3f9132023ae0",
+  "discovery": "ca9238f17318e5d50e7d1583f03484ca0a9dbe7300e80e1d717149c62f2769a2",
+  "negativeRelay": "INCOMPATIBLE",
+  "positiveSable": "COMPATIBLE"
+}

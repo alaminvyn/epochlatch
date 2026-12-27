@@ -50,7 +50,9 @@ test('navigation, verification disclosures and narrow layouts', async ({ page },
   await navigation.getByRole('link', { name: 'Verification', exact: true }).click();
   await expect(page.getByRole('heading', { name: 'GenLayer Studio preflight' })).toBeVisible();
   await expect(page.getByText(/single unsigned leader execution/)).toBeVisible();
-  await expect(page.getByText(/finalized task was open with Atlas/)).toBeVisible();
+  await expect(page.getByText(/All 16 transactions on the patched deployment finalized/)).toBeVisible();
+  await expect(page.getByRole('link', { name: 'Download finalized Clarke evidence' })).toHaveAttribute('href', '/clarke-finalized-evidence.json');
+  await expect(page.getByRole('heading', { name: 'Original deployment history' })).toBeVisible();
   await expect(page.getByRole('link', { name: 'Download Studio receipt evidence' })).toHaveAttribute('download', 'epochlatch-studio-model-preflight.json');
   expect(await page.evaluate(() => document.documentElement.scrollWidth)).toBeLessThanOrEqual(page.viewportSize()!.width);
   await page.goto('/#reviewer');

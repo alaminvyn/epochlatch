@@ -1,6 +1,8 @@
 import { ArrowDownToLine, ArrowUpRight, FileText, FlaskConical, Radio, Workflow } from 'lucide-react';
 import studio from '../artifacts/epochlatch-studio-model-preflight.json';
 import studioRecord from '../artifacts/epochlatch-studio-model-preflight.json?url';
+import finalized from '../artifacts/clarke-patched-finalized-completion.json';
+import completion from '../artifacts/clarke-patched-tx16-receipt.json';
 import clarkeCheck from '../artifacts/clarke-recovery-feasibility.json';
 import clarkeRecord from '../artifacts/clarke-semantic-decoded-evidence.json?url';
 import clarkeCheckRecord from '../artifacts/clarke-recovery-feasibility.json?url';
@@ -9,6 +11,8 @@ import integration from '../docs/INTEGRATION.md?url';
 import diagnostics from '../docs/SEMANTIC-RELIABILITY.md?url';
 
 const authority = clarkeCheck.networkAndCurrentState.finalized;
+const result = finalized.task;
+const explorer = 'https://scan.testnet-chain.genlayer.com';
 const date = new Intl.DateTimeFormat('en', { dateStyle: 'medium', timeZone: 'UTC' });
 
 export function Verification() {
@@ -32,8 +36,22 @@ export function Verification() {
       </section>
       <section className="evidence-entry">
         <div className="evidence-label"><span className="heading-icon"><Radio size={18} /></span><span>Public testnet receipts</span></div>
-        <div><h2>Clarke testnet</h2><p>As of {date.format(new Date(clarkeCheck.networkAndCurrentState.observedAt))}, the finalized task was open with Atlas at epoch {authority.epoch} and checkpoint {authority.checkpoint}.</p>
-          <p>Relay was incompatible. The original Sable attempt and appeal reached no majority. A clarified offer returned insufficient evidence. The Studio patch has yet to be deployed to Clarke.</p>
+        <div><h2>Clarke testnet</h2>
+          <p>All {finalized.lifecycle.length} transactions on the patched deployment finalized with successful execution and majority agreement.</p>
+          <p>Task <code>{result.id}</code> is <strong>{result.status}</strong> under Sable at epoch {result.epoch}. Checkpoint {result.checkpoint} preserves the original discovery commitment and records all three source-linked artifacts.</p>
+          <ul className="evidence-outcomes">
+            <li><strong>Relay</strong> <span>{finalized.relay.decision.toLowerCase()} · Atlas retained epoch 1</span></li>
+            <li><strong>Sable</strong> <span>{finalized.sable.decision.toLowerCase()} · acquired epoch 2</span></li>
+          </ul>
+          <div className="evidence-links">
+            <a className="evidence-link" href="/clarke-finalized-evidence.json" download="clarke-finalized-evidence.json">Download finalized Clarke evidence <ArrowDownToLine size={15} /></a>
+            <a className="evidence-link" href={`${explorer}/address/${finalized.contract}`}>Clarke contract <ArrowUpRight size={15} /></a>
+            <a className="evidence-link" href={`${explorer}/tx/${completion.evmHash}`}>Completion transaction <ArrowUpRight size={15} /></a>
+            <a className="evidence-link" href="https://github.com/alaminvyn/epochlatch/blob/main/submission-assets/CLARKE-EVIDENCE.md">All 16 transaction links <ArrowUpRight size={15} /></a>
+          </div>
+          <p>Recorded finalized readback at block {finalized.block}, {date.format(new Date(finalized.checkedAt))} UTC.</p>
+          <h3>Original deployment history</h3>
+          <p>The original deployment’s archived readback showed Atlas at epoch {authority.epoch} and checkpoint {authority.checkpoint}. Its Sable evaluation and appeal reached no majority. The clarified offer returned insufficient evidence.</p>
           <div className="evidence-links">
             <a className="evidence-link" href={clarkeRecord} download="clarke-semantic-decoded-evidence.json">Download decoded receipts <ArrowDownToLine size={15} /></a>
             <a className="evidence-link" href={clarkeCheckRecord} download="clarke-recovery-feasibility.json">Download finalized-state check <ArrowDownToLine size={15} /></a>

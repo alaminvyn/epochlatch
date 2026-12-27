@@ -1,0 +1,33 @@
+{
+  "network": "Clarke",
+  "contract": "0x67B2687f842bEF1da9752a475ec6E4b1E27C8CC1",
+  "authority": {
+    "task": "docs-brief-042",
+    "holder": "atlas",
+    "epoch": 1,
+    "read": "latest-final"
+  },
+  "artifact": {
+    "caveat": "Discovery describes the service. A separate authority check is required before work can be accepted for an EpochLatch task.",
+    "finding": "The Agent Card advertises the service interface, supported protocol version, and skills. The client uses the advertised interface when sending work.",
+    "id": "a2a-discovery",
+    "schema": "cited-note-v1",
+    "source": "https://a2a-protocol.org/latest/specification/#44-agent-discovery-objects",
+    "title": "Discover a remote agent"
+  },
+  "commitment": {
+    "schema": "cited-note-v1",
+    "digest": "ca9238f17318e5d50e7d1583f03484ca0a9dbe7300e80e1d717149c62f2769a2",
+    "ref": "sha256:ca9238f17318e5d50e7d1583f03484ca0a9dbe7300e80e1d717149c62f2769a2"
+  },
+  "controlledInterruption": "CONTROLLED_WORKER_INTERRUPTION",
+  "nextWrite": {
+    "method": "submit_checkpoint",
+    "args": [
+      "docs-brief-042",
+      "u256:1",
+      "",
+      "{\"artifacts\":{\"a2a-discovery\":{\"digest\":\"ca9238f17318e5d50e7d1583f03484ca0a9dbe7300e80e1d717149c62f2769a2\",\"ref\":\"sha256:ca9238f17318e5d50e7d1583f03484ca0a9dbe7300e80e1d717149c62f2769a2\",\"schema\":\"cited-note-v1\"}},\"completed\":\"Accepted the agent discovery note and its canonical source.\",\"remaining\":\"Add network routing and transaction execution notes with explicit caveats.\"}"
+    ]
+  }
+}

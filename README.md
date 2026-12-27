@@ -6,6 +6,8 @@ The demonstration builds a three-note technical brief from public A2A and GenLay
 
 [Open the control room](https://epochlatch.vercel.app/) · [Verification evidence](https://epochlatch.vercel.app/#verification) · [Source versions](docs/SOURCE-VERSIONS.md)
 
+The patched Clarke deployment **finalized all 16 transactions**. Sable completed the task at epoch 2 with checkpoint continuity and all three artifact commitments verified. [Clarke evidence index](submission-assets/CLARKE-EVIDENCE.md) · [Exact source](docs/SOURCE-VERSIONS.md)
+
 ## Run locally
 
 Requires Node.js 22.12 or later and Python 3.9 or later for the loopback demonstration.
@@ -31,7 +33,7 @@ npm test
 npm run build
 ```
 
-The app builds as a static Vercel-compatible Vite deployment. The live view activates when `VITE_EPOCHLATCH_CONTRACT` names an approved deployment. The example selects Clarke. The browser checks the separate consensus deployment identity and uses finalized state for reads. The public site displays historical evidence because the Clarke RPC does not accept the browser preflight from its production origin. Transactions remain on hold. See the [release runbook](docs/DEPLOYMENT.md) for the deployment and evidence gates.
+The app builds as a static Vercel-compatible Vite deployment. The live view activates when `VITE_EPOCHLATCH_CONTRACT` names an approved deployment. The example selects Clarke. The browser checks the separate consensus deployment identity and uses finalized state for reads. The public site serves recorded finalized Clarke evidence. The live browser read path remains unconfigured because Clarke’s RPC does not accept the production origin’s browser preflight. Transactions remain on hold. See the [release runbook](docs/DEPLOYMENT.md) for the deployment and evidence gates.
 
 ## Project files
 

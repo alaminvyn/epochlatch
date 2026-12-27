@@ -1,0 +1,64 @@
+{
+  "network": "Clarke",
+  "contract": "0x67B2687f842bEF1da9752a475ec6E4b1E27C8CC1",
+  "authority": {
+    "task": "docs-brief-042",
+    "holder": "sable",
+    "epoch": 2,
+    "read": "latest-final"
+  },
+  "acceptedCheckpoint": "1bcb3b57cd64a032caf0cac1b7f2df8c43a8a0650d47430172de5fdd933d672e",
+  "artifacts": {
+    "a2a-discovery": {
+      "caveat": "Discovery describes the service. A separate authority check is required before work can be accepted for an EpochLatch task.",
+      "finding": "The Agent Card advertises the service interface, supported protocol version, and skills. The client uses the advertised interface when sending work.",
+      "id": "a2a-discovery",
+      "schema": "cited-note-v1",
+      "source": "https://a2a-protocol.org/latest/specification/#44-agent-discovery-objects",
+      "title": "Discover a remote agent"
+    },
+    "genlayer-routing": {
+      "caveat": "Clarke and Bradbury share a chain ID. Verify the consensus deployment and the node endpoint separately.",
+      "finding": "An Intelligent Contract read needs a GenLayer node that serves gen_call. The underlying chain RPC handles ordinary Ethereum operations.",
+      "id": "genlayer-routing",
+      "schema": "cited-note-v1",
+      "source": "https://docs.genlayer.com/developers/networks",
+      "title": "Route reads to a GenLayer node"
+    },
+    "genlayer-lifecycle": {
+      "caveat": "A finalized transaction can contain a failed execution. Confirm the expected state before dispatching successor work.",
+      "finding": "Read the GenLayer execution result and then query authoritative contract state using the latest finalized variant.",
+      "id": "genlayer-lifecycle",
+      "schema": "cited-note-v1",
+      "source": "https://docs.genlayer.com/api-references/genlayer-js",
+      "title": "Confirm the execution result"
+    }
+  },
+  "commitments": {
+    "a2a-discovery": {
+      "digest": "ca9238f17318e5d50e7d1583f03484ca0a9dbe7300e80e1d717149c62f2769a2",
+      "ref": "sha256:ca9238f17318e5d50e7d1583f03484ca0a9dbe7300e80e1d717149c62f2769a2",
+      "schema": "cited-note-v1"
+    },
+    "genlayer-routing": {
+      "schema": "cited-note-v1",
+      "digest": "f962444915d35bb402f05758c47f84aa4c692da9d1047abe4e2992a9a002c511",
+      "ref": "sha256:f962444915d35bb402f05758c47f84aa4c692da9d1047abe4e2992a9a002c511"
+    },
+    "genlayer-lifecycle": {
+      "schema": "cited-note-v1",
+      "digest": "8e96d0e62f2d9c7eb10581fc6ab345c3ac2a6460708cbf6802820a5b182c6b7e",
+      "ref": "sha256:8e96d0e62f2d9c7eb10581fc6ab345c3ac2a6460708cbf6802820a5b182c6b7e"
+    }
+  },
+  "staleDispatch": "STALE_OR_UNAUTHORIZED_LEASE",
+  "nextWrite": {
+    "method": "submit_checkpoint",
+    "args": [
+      "docs-brief-042",
+      "u256:2",
+      "1bcb3b57cd64a032caf0cac1b7f2df8c43a8a0650d47430172de5fdd933d672e",
+      "{\"artifacts\":{\"a2a-discovery\":{\"digest\":\"ca9238f17318e5d50e7d1583f03484ca0a9dbe7300e80e1d717149c62f2769a2\",\"ref\":\"sha256:ca9238f17318e5d50e7d1583f03484ca0a9dbe7300e80e1d717149c62f2769a2\",\"schema\":\"cited-note-v1\"},\"genlayer-lifecycle\":{\"digest\":\"8e96d0e62f2d9c7eb10581fc6ab345c3ac2a6460708cbf6802820a5b182c6b7e\",\"ref\":\"sha256:8e96d0e62f2d9c7eb10581fc6ab345c3ac2a6460708cbf6802820a5b182c6b7e\",\"schema\":\"cited-note-v1\"},\"genlayer-routing\":{\"digest\":\"f962444915d35bb402f05758c47f84aa4c692da9d1047abe4e2992a9a002c511\",\"ref\":\"sha256:f962444915d35bb402f05758c47f84aa4c692da9d1047abe4e2992a9a002c511\",\"schema\":\"cited-note-v1\"}},\"completed\":\"Accepted all three source-linked notes. The discovery commitment is unchanged.\",\"remaining\":\"All required notes have been accepted.\"}"
+    ]
+  }
+}

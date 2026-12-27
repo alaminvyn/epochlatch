@@ -1,0 +1,96 @@
+{
+  "contract": "0x67B2687f842bEF1da9752a475ec6E4b1E27C8CC1",
+  "task": "docs-brief-042",
+  "sourceSha256": "58de87af75712dbd24c04f48827ac9987d1419c45f4073db4237069d303209eb",
+  "finalizedTransactions": 16,
+  "completionId": "0xc6ea6e07613be70cc36aa7a968f0cfdac1b4100e91314541973365e9205f98cd",
+  "checkpoint1": "1bcb3b57cd64a032caf0cac1b7f2df8c43a8a0650d47430172de5fdd933d672e",
+  "checkpoint2": "2e5e003c9ccfe9bcd6f72ff4ae4f4aa9291220063a384de8d9dd3f9132023ae0",
+  "preservedArtifact": "ca9238f17318e5d50e7d1583f03484ca0a9dbe7300e80e1d717149c62f2769a2",
+  "files": [
+    {
+      "file": "clarke-patched-tx1-receipt.json",
+      "sha256": "4aba2fb841cf2a278ee9bbb4a96c40c463791e2d2a282a196c7d2cf637329172"
+    },
+    {
+      "file": "clarke-patched-tx2-receipt.json",
+      "sha256": "fd5b7e5b48f483d0aa0e0831d4584124beaf5d735c01a1ecb959809dc57cfa6b"
+    },
+    {
+      "file": "clarke-patched-tx3-receipt.json",
+      "sha256": "182cbd691d3329a5c53375369edf780233d2373c52eb1d30bddd403c3ae9b80a"
+    },
+    {
+      "file": "clarke-patched-tx4-receipt.json",
+      "sha256": "db02a9aaa60615f2541b99a1989a09524b67595dcc86597e68ce5f4509f70b92"
+    },
+    {
+      "file": "clarke-patched-tx5-receipt.json",
+      "sha256": "f9ebdfb5c60565d15436da60b0d1540b4a5f0a19090e082ef3d77a55ccab15da"
+    },
+    {
+      "file": "clarke-patched-tx6-receipt.json",
+      "sha256": "b5f72f1ea90353f4f94bcf1ceb76ab86c2aa414dd9c53d52d09da2069048d550"
+    },
+    {
+      "file": "clarke-patched-tx7-receipt.json",
+      "sha256": "5b0556072cc157e2c18697fba917d4edb6db386e317eea435d9b253a50060872"
+    },
+    {
+      "file": "clarke-patched-tx8-receipt.json",
+      "sha256": "060c28a04cb33dff3369561661081719c6a2b4de4766bf31f9b9efedffa2e8fc"
+    },
+    {
+      "file": "clarke-patched-tx9-receipt.json",
+      "sha256": "6454b45e0132e172325e46fa6c67afac58b09b26fe07f43bfbbd57f09d2afc4d"
+    },
+    {
+      "file": "clarke-patched-tx10-receipt.json",
+      "sha256": "ad47e670b8a7d47abed131601467e3e1dda7722a2d10324608ee4172be773609"
+    },
+    {
+      "file": "clarke-patched-tx11-receipt.json",
+      "sha256": "134a51ef26224b1d5273d11cee535f352952291963245ed88bdd2b464b5a1cd5"
+    },
+    {
+      "file": "clarke-patched-tx12-receipt.json",
+      "sha256": "c076ee0bef0b4957ed100a90acccfa995030bb38f43a36dce85850ddbde6d1ca"
+    },
+    {
+      "file": "clarke-patched-tx13-receipt.json",
+      "sha256": "f797e6eeb1da7c91f30a6ce06dc1f2707f3f41006c722e10c3f304b9d5cf5b07"
+    },
+    {
+      "file": "clarke-patched-tx14-receipt.json",
+      "sha256": "a2e841b4ff09f3712aa4c128182a1138b129de32e980e90c82bd98e3fb6cc8fb"
+    },
+    {
+      "file": "clarke-patched-tx15-receipt.json",
+      "sha256": "8b5913dd30c4f3731b03dd48b35b4a110216cb1dccfe3c74e2de853810587a3b"
+    },
+    {
+      "file": "clarke-patched-tx16-receipt.json",
+      "sha256": "6a1eaf7cdd69db99cec9cfda4ea9d533cfc67fab1e8b776ce479efcd9edf801b"
+    },
+    {
+      "file": "clarke-patched-finalized-completion.json",
+      "sha256": "98fd9a8c6a1c1a09028f58435c8639e3269bfb1756563e743956f556397e47fc"
+    },
+    {
+      "file": "clarke-patched-atlas-worker.json",
+      "sha256": "6ec58d6d8ac9e09c50a73abeb679ab2aef0b5ffe9a351f2ed0505fc8e0a84eae"
+    },
+    {
+      "file": "clarke-patched-sable-worker.json",
+      "sha256": "a4e9bcc8a8fbc1df6663569a1f39104a179da134596404c7ba48cea3ad4dfc3d"
+    },
+    {
+      "file": "clarke-patched-stale-epoch-unsigned.json",
+      "sha256": "10c017198d26d12374239a096e0f0f25446ca97faf86402a7d814eed029f0a53"
+    },
+    {
+      "file": "epochlatch-studio-model-preflight.json",
+      "sha256": "a96bf121e43b7d6cca48ec63f31ddbdc2982ed27c9017f03029e515022747162"
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "observedAt": "2026-12-27T12:42:12.068Z",
+  "step": 2,
+  "evmHash": "0x3417af0f33bf3815eb56c424cb3c7d9907ec55f213b297ee2ed2cfa7757f7c61",
+  "id": "0x988b8f1c1da35ff8ed3a0ad17329ebf4fc1668cf22a9ef2f2a4fafffe0b1d0c2",
+  "contract": "0x67B2687f842bEF1da9752a475ec6E4b1E27C8CC1",
+  "from": "0xf6dbf59ccaa56d044c3e7bb72a136b96c277d52b",
+  "nonce": 81,
+  "block": "1259890",
+  "evmStatus": "success",
+  "status": "ACCEPTED",
+  "execution": "FINISHED_WITH_RETURN",
+  "consensus": "MAJORITY_AGREE",
+  "manifestDigest": "9d916d94a8dd427ca8dfdfdfa5c78baf77d93426d20905d8eeb2efa65960571b",
+  "sourceSha256": "58de87af75712dbd24c04f48827ac9987d1419c45f4073db4237069d303209eb",
+  "depositWei": "3000000000018429",
+  "gasUsed": "3898195",
+  "effectiveGasPrice": "10000000",
+  "protocol": "epochlatch/1",
+  "runtimeView": "latest-nonfinal",
+  "atlas": {
+    "controller": "0xf6dbf59ccaa56d044c3e7bb72a136b96c277d52b",
+    "digest": "9d916d94a8dd427ca8dfdfdfa5c78baf77d93426d20905d8eeb2efa65960571b",
+    "id": "atlas",
+    "name": "Atlas",
+    "revision": 1
+  }
+}

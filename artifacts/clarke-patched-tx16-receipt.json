@@ -1,0 +1,132 @@
+{
+  "observedAt": "2026-12-27T14:58:58.976Z",
+  "step": 16,
+  "evmHash": "0x2d21fe6eac3a5c9fbbfc34a7eda84802f9d0baad90950069e9a8171ef22ab773",
+  "id": "0xc6ea6e07613be70cc36aa7a968f0cfdac1b4100e91314541973365e9205f98cd",
+  "contract": "0x67B2687f842bEF1da9752a475ec6E4b1E27C8CC1",
+  "from": "0xd62c747bc929025ea2b337da8dfff8c95d84a265",
+  "nonce": 12,
+  "block": "1261846",
+  "evmStatus": "success",
+  "status": "ACCEPTED",
+  "execution": "FINISHED_WITH_RETURN",
+  "consensus": "MAJORITY_AGREE",
+  "checkpointDigest": "2e5e003c9ccfe9bcd6f72ff4ae4f4aa9291220063a384de8d9dd3f9132023ae0",
+  "artifactDigest": "ca9238f17318e5d50e7d1583f03484ca0a9dbe7300e80e1d717149c62f2769a2",
+  "sourceSha256": "58de87af75712dbd24c04f48827ac9987d1419c45f4073db4237069d303209eb",
+  "depositWei": "3000000000018429",
+  "gasUsed": "2372138",
+  "effectiveGasPrice": "10000000",
+  "lifecycle": {
+    "storedStatus": "Accepted",
+    "storedStatusCode": 5,
+    "projectedStatus": "Accepted",
+    "projectedStatusCode": 5,
+    "resolutionAction": "NoOp",
+    "resolutionActionCode": 0,
+    "resolutionSource": "FullReveal",
+    "resolutionSourceCode": 6,
+    "decisionId": "1",
+    "decisionActive": true,
+    "evaluatedAt": 1798383536,
+    "executionGeneration": "1"
+  },
+  "appealDeadlineUtc": "2026-12-27T15:28:51.000Z",
+  "runtimeView": "latest-nonfinal",
+  "task": {
+    "checkpoint": 2,
+    "checkpointDigest": "2e5e003c9ccfe9bcd6f72ff4ae4f4aa9291220063a384de8d9dd3f9132023ae0",
+    "completion": {
+      "artifacts": {
+        "a2a-discovery": {
+          "digest": "ca9238f17318e5d50e7d1583f03484ca0a9dbe7300e80e1d717149c62f2769a2",
+          "ref": "sha256:ca9238f17318e5d50e7d1583f03484ca0a9dbe7300e80e1d717149c62f2769a2",
+          "schema": "cited-note-v1"
+        },
+        "genlayer-lifecycle": {
+          "digest": "8e96d0e62f2d9c7eb10581fc6ab345c3ac2a6460708cbf6802820a5b182c6b7e",
+          "ref": "sha256:8e96d0e62f2d9c7eb10581fc6ab345c3ac2a6460708cbf6802820a5b182c6b7e",
+          "schema": "cited-note-v1"
+        },
+        "genlayer-routing": {
+          "digest": "f962444915d35bb402f05758c47f84aa4c692da9d1047abe4e2992a9a002c511",
+          "ref": "sha256:f962444915d35bb402f05758c47f84aa4c692da9d1047abe4e2992a9a002c511",
+          "schema": "cited-note-v1"
+        }
+      },
+      "checkpoint": "2e5e003c9ccfe9bcd6f72ff4ae4f4aa9291220063a384de8d9dd3f9132023ae0",
+      "epoch": 2,
+      "holder": "sable"
+    },
+    "epoch": 2,
+    "holder": "sable",
+    "holderRevision": 1,
+    "id": "docs-brief-042",
+    "lastHandoff": "sable-continuity-v2",
+    "owner": "0xf6dbf59ccaa56d044c3e7bb72a136b96c277d52b",
+    "proposalCount": 2,
+    "requirements": {
+      "capabilities": [
+        "source-attribution",
+        "structured-json"
+      ],
+      "constraints": "Every note must point to an official source and keep operational caveats explicit. Keep first-party terminology and distinguish shared chain ID from deployment identity. Preserve accepted notes byte for byte when resuming.",
+      "deliverables": {
+        "a2a-discovery": "cited-note-v1",
+        "genlayer-lifecycle": "cited-note-v1",
+        "genlayer-routing": "cited-note-v1"
+      },
+      "scope": "Produce a short technical brief for an engineer connecting an A2A agent to GenLayer. Cover agent discovery, Intelligent Contract routing, and verification of the execution result.",
+      "taskType": "technical-research",
+      "title": "Agent integration brief"
+    },
+    "requirementsDigest": "3af54d2b48903a0a31f3cd39daf4f9e6c51b97f2a3949a46732deda0a1cd80e0",
+    "status": "COMPLETED"
+  },
+  "checkpoint": {
+    "artifacts": {
+      "a2a-discovery": {
+        "digest": "ca9238f17318e5d50e7d1583f03484ca0a9dbe7300e80e1d717149c62f2769a2",
+        "ref": "sha256:ca9238f17318e5d50e7d1583f03484ca0a9dbe7300e80e1d717149c62f2769a2",
+        "schema": "cited-note-v1"
+      },
+      "genlayer-lifecycle": {
+        "digest": "8e96d0e62f2d9c7eb10581fc6ab345c3ac2a6460708cbf6802820a5b182c6b7e",
+        "ref": "sha256:8e96d0e62f2d9c7eb10581fc6ab345c3ac2a6460708cbf6802820a5b182c6b7e",
+        "schema": "cited-note-v1"
+      },
+      "genlayer-routing": {
+        "digest": "f962444915d35bb402f05758c47f84aa4c692da9d1047abe4e2992a9a002c511",
+        "ref": "sha256:f962444915d35bb402f05758c47f84aa4c692da9d1047abe4e2992a9a002c511",
+        "schema": "cited-note-v1"
+      }
+    },
+    "completed": "Accepted all three source-linked notes. The discovery commitment is unchanged.",
+    "digest": "2e5e003c9ccfe9bcd6f72ff4ae4f4aa9291220063a384de8d9dd3f9132023ae0",
+    "epoch": 2,
+    "holder": "sable",
+    "previous": "1bcb3b57cd64a032caf0cac1b7f2df8c43a8a0650d47430172de5fdd933d672e",
+    "remaining": "All required notes have been accepted.",
+    "seq": 2,
+    "task": "docs-brief-042"
+  },
+  "pendingCheckpoint": {},
+  "wallets": [
+    {
+      "address": "0xf6dBF59cCaA56D044c3e7Bb72a136B96C277d52B",
+      "clarkeLatest": 91,
+      "clarkePending": 91,
+      "l2Latest": 91,
+      "l2Pending": 91,
+      "matchesExpected": true
+    },
+    {
+      "address": "0xD62c747bC929025ea2b337Da8dfFf8c95d84A265",
+      "clarkeLatest": 13,
+      "clarkePending": 13,
+      "l2Latest": 13,
+      "l2Pending": 13,
+      "matchesExpected": true
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "observedAt": "2026-12-27T12:49:09.552Z",
+  "step": 4,
+  "evmHash": "0x63890cf2008cbf8c324e93a319bd7b005651f082f8b755b2fc093478fc079f58",
+  "id": "0xbaf1f2ff21a3e213d12637692c2291fbd4500245307f6fcf85f4b2881a3bfd99",
+  "contract": "0x67B2687f842bEF1da9752a475ec6E4b1E27C8CC1",
+  "from": "0xd62c747bc929025ea2b337da8dfff8c95d84a265",
+  "nonce": 7,
+  "block": "1259975",
+  "evmStatus": "success",
+  "status": "ACCEPTED",
+  "execution": "FINISHED_WITH_RETURN",
+  "consensus": "MAJORITY_AGREE",
+  "manifestDigest": "8227d495bf450329867b712be070b43de7a687ab92c68b6b14a975c350390028",
+  "sourceSha256": "58de87af75712dbd24c04f48827ac9987d1419c45f4073db4237069d303209eb",
+  "depositWei": "3000000000018429",
+  "gasUsed": "2600856",
+  "effectiveGasPrice": "10000000",
+  "runtimeView": "latest-nonfinal",
+  "relay": {
+    "controller": "0xd62c747bc929025ea2b337da8dfff8c95d84a265",
+    "digest": "8227d495bf450329867b712be070b43de7a687ab92c68b6b14a975c350390028",
+    "id": "relay",
+    "name": "Relay",
+    "revision": 1
+  }
+}
