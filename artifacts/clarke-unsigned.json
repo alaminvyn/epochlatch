@@ -1,0 +1,21 @@
+{
+  "endpoint": "https://rpc.clarke.genlayer.com",
+  "chainId": 4221,
+  "consensus": "0xa44222E0beDaB12329557499ae6E555b1c9D02ee",
+  "genesis": "0x17d89764d4f4f963158fc4c5e8f2cb670c2837740b35f37081c12860c3df97e4",
+  "addressManager": "0xa79da7c238905fd0f10298cd579b0733ad1b1d0e",
+  "sourceSha256": "ec598d4acda7ef353dea28a74dd5b604216dc9acc0691bc3ecc75e81e779a74e",
+  "simulation": {
+    "status": {
+      "code": 0,
+      "message": "success"
+    },
+    "data": "00",
+    "runtime": "v0.4.0-rc1-x86_64-linux-release"
+  },
+  "quote": {
+    "source": "network-default",
+    "verified": "verified",
+    "depositWei": "3000000000018429"
+  }
+}

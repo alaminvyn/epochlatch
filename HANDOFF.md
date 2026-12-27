@@ -20,3 +20,7 @@ No deployment address, GenLayer transaction ID, official public URL, or deployed
 2. Obtain explicit authorization to transmit the contract source to the selected testnet for simulation. Automatic review rejected the initial public-testnet source-bearing probe, because it would have transmitted the local source without separate approval. The source-free checks passed. Obtain the public dedicated test wallet addresses for balance checks and owner authorization of each signed transaction.
 3. Confirm `git status --short --branch`, verify the implementation commit and contract digest, and rerun a gate only if its inputs changed. For a fresh checkout run `npm ci` and `uv sync --locked`. For the local workflow run `python3 -m agents.demo` and `npm run dev`.
 4. Perform the approved network proof, record finalized handoff evidence, and obtain on-chain method profiling where available. Publish GitHub and Vercel separately after each approval. Verify anonymous public access and refresh the release record and submission draft. Builder Portal activity requires its own owner approval.
+
+## Authorized release update
+
+The owner approved GitHub publication as `alaminvyn` (57105473), Vercel project `epochlatch`, and the unsigned Clarke constructor simulation. The simulation passed. See [Clarke evidence and wallet plan](docs/CLARKE-RELEASE.md). Wallet addresses, balance checks, and approvals for signed transactions remain pending.
