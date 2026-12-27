@@ -1,0 +1,96 @@
+{
+  "step": 13,
+  "id": "0x44a2b2ad6db107032a4bcec142eecc5cb6a64b9dfb8efef9fe89b2e03d7a364b",
+  "appealHash": "0xb06d6263d8b9cd27f887e87ae6a2adba31a34f44b792f358883cc5f03ba99ad6",
+  "status": "UNDETERMINED",
+  "execution": "FINISHED_WITH_RETURN",
+  "consensus": "NO_MAJORITY",
+  "lifecycle": {
+    "storedStatus": "Undetermined",
+    "storedStatusCode": 6,
+    "projectedStatus": "Undetermined",
+    "projectedStatusCode": 6,
+    "resolutionAction": "NoOp",
+    "resolutionActionCode": 0,
+    "resolutionSource": "FullReveal",
+    "resolutionSourceCode": 6,
+    "decisionId": "2",
+    "decisionActive": true,
+    "evaluatedAt": 1798368068,
+    "executionGeneration": "2"
+  },
+  "votes": [
+    "TIMEOUT",
+    "NONDET_DISAGREE",
+    "NONDET_DISAGREE",
+    "FINISHED_WITH_RETURN",
+    "NONDET_DISAGREE",
+    "FINISHED_WITH_RETURN",
+    "NONDET_DISAGREE",
+    "NONDET_DISAGREE",
+    "FINISHED_WITH_RETURN",
+    "FINISHED_WITH_RETURN",
+    "FINISHED_WITH_RETURN"
+  ],
+  "appealDeadline": 1798369604,
+  "appealDeadlineUtc": "2026-12-27T11:06:44.000Z",
+  "proposal": {
+    "axes": null,
+    "checkpoint": "1bcb3b57cd64a032caf0cac1b7f2df8c43a8a0650d47430172de5fdd933d672e",
+    "checkpointSeq": 1,
+    "decidedEpoch": null,
+    "decision": "",
+    "evidence": {
+      "plan": {
+        "genlayer-lifecycle": "Read https://docs.genlayer.com/api-references/genlayer-js, cite it and retain the caveat about confirm the execution result.",
+        "genlayer-routing": "Read https://docs.genlayer.com/developers/networks, cite it and retain the caveat about route reads to a genlayer node."
+      },
+      "preserve": {
+        "a2a-discovery": "ca9238f17318e5d50e7d1583f03484ca0a9dbe7300e80e1d717149c62f2769a2"
+      },
+      "sample": "Use the node endpoint for gen_call. Clarke and Bradbury share chain ID 4221, so confirm deployment identity independently and read the latest finalized variant."
+    },
+    "evidenceDigest": "2e3edf1a4819f172d3b5c5ea5722cc07a6c4aa4d3f5a7011da45a6acfcf01e86",
+    "fromAgent": "atlas",
+    "fromEpoch": 1,
+    "id": "sable-offer",
+    "justification": "Atlas stopped after the accepted discovery note. Preserve it and resume the brief.",
+    "manifestDigest": "5c6be77870d20319a346240b63e9d8fd8e44b497e9830a82c410b1973babcd2e",
+    "requirementsDigest": "3af54d2b48903a0a31f3cd39daf4f9e6c51b97f2a3949a46732deda0a1cd80e0",
+    "revision": 1,
+    "route": "",
+    "status": "ACCEPTED",
+    "successor": "sable"
+  },
+  "task": {
+    "checkpoint": 1,
+    "checkpointDigest": "1bcb3b57cd64a032caf0cac1b7f2df8c43a8a0650d47430172de5fdd933d672e",
+    "completion": null,
+    "epoch": 1,
+    "holder": "atlas",
+    "holderRevision": 1,
+    "id": "docs-brief-042",
+    "lastHandoff": "",
+    "owner": "0xf6dbf59ccaa56d044c3e7bb72a136b96c277d52b",
+    "proposalCount": 2,
+    "requirements": {
+      "capabilities": [
+        "source-attribution",
+        "structured-json"
+      ],
+      "constraints": "Every note must point to an official source and keep operational caveats explicit. Keep first-party terminology and distinguish shared chain ID from deployment identity. Preserve accepted notes byte for byte when resuming.",
+      "deliverables": {
+        "a2a-discovery": "cited-note-v1",
+        "genlayer-lifecycle": "cited-note-v1",
+        "genlayer-routing": "cited-note-v1"
+      },
+      "scope": "Produce a short technical brief for an engineer connecting an A2A agent to GenLayer. Cover agent discovery, Intelligent Contract routing, and verification of the execution result.",
+      "taskType": "technical-research",
+      "title": "Agent integration brief"
+    },
+    "requirementsDigest": "3af54d2b48903a0a31f3cd39daf4f9e6c51b97f2a3949a46732deda0a1cd80e0",
+    "status": "OPEN"
+  },
+  "finalizedTask": null,
+  "runtimeView": "latest-nonfinal"
+}

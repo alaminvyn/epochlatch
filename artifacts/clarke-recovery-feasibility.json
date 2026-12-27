@@ -1,0 +1,123 @@
+{
+  "networkAndCurrentState": {
+    "observedAt": "2026-12-27T11:03:58.292Z",
+    "endpoint": "https://rpc.clarke.genlayer.com",
+    "chainId": 4221,
+    "genesis": "0x17d89764d4f4f963158fc4c5e8f2cb670c2837740b35f37081c12860c3df97e4",
+    "consensus": "0xa44222E0beDaB12329557499ae6E555b1c9D02ee",
+    "manager": "0xa79da7c238905fd0f10298cd579b0733ad1b1d0e",
+    "contract": "0xBF44d2db8A7805F479781A8eAD196cc4BE5085cD",
+    "id": "sable-recovery-readonly-v3",
+    "gasPriceWei": "10000000",
+    "balanceAWei": "97486467844679842907",
+    "balanceBWei": "493852336869959260",
+    "finalized": {
+      "id": "docs-brief-042",
+      "owner": "0xf6dbf59ccaa56d044c3e7bb72a136b96c277d52b",
+      "status": "OPEN",
+      "epoch": 1,
+      "holder": "atlas",
+      "checkpoint": 1,
+      "checkpointDigest": "1bcb3b57cd64a032caf0cac1b7f2df8c43a8a0650d47430172de5fdd933d672e",
+      "proposalCount": 3
+    },
+    "decided": {
+      "id": "docs-brief-042",
+      "owner": "0xf6dbf59ccaa56d044c3e7bb72a136b96c277d52b",
+      "status": "OPEN",
+      "epoch": 1,
+      "holder": "atlas",
+      "checkpoint": 1,
+      "checkpointDigest": "1bcb3b57cd64a032caf0cac1b7f2df8c43a8a0650d47430172de5fdd933d672e",
+      "proposalCount": 3
+    }
+  },
+  "walletRoles": {
+    "A": {
+      "address": "0xf6dBF59cCaA56D044c3e7Bb72a136B96C277d52B",
+      "roles": [
+        "task owner",
+        "Atlas"
+      ]
+    },
+    "B": {
+      "address": "0xD62c747bC929025ea2b337Da8dfFf8c95d84A265",
+      "roles": [
+        "Relay",
+        "Sable"
+      ]
+    }
+  },
+  "existingDeploymentEvaluation": {
+    "method": "gen_call",
+    "type": "write",
+    "function": "evaluate_handoff",
+    "proposal": "sable-recovery-readonly-v3",
+    "rpcCode": -32000,
+    "status": "GenVM user error",
+    "llmCalls": 0,
+    "modelBackedVerdictCollected": false,
+    "constraint": "evaluate_handoff requires an accepted proposal. The documented RPC runs a single call and discards its writes, so separately simulating propose and accept cannot stage a fresh offer on this address.",
+    "earlierProposalAdmissionEvidence": "clarke-existing-recovery-probe.json",
+    "historicalModelReceiptEvidence": "clarke-semantic-decoded-evidence.json"
+  },
+  "patchedUnsignedEvaluation": {
+    "method": "gen_call",
+    "type": "deploy",
+    "sourceSha256": "58de87af75712dbd24c04f48827ac9987d1419c45f4073db4237069d303209eb",
+    "constructorHarnessSha256": "ab2234e25d405c9d859db9269417372f55c0cc5d10fa0b7768377c5c23628e7e",
+    "freshOfferFingerprint": "30511558e28a58bbe996a1898944aacacc923d6a3ab440697edbf7e6905fb573",
+    "fixture": "Temporary constructor seeded the confirmed Clarke checkpoint, Atlas task state, Sable manifest, and previously accepted evidence with a new offer ID and justification. It called the unchanged patched propose and evaluate methods. The accepted evidence state was seeded because the two live wallet roles cannot be staged across unsigned calls.",
+    "rpcCode": -32603,
+    "rpcMessage": "Internal error",
+    "modelInvocationVerified": false,
+    "modelBackedVerdictCollected": false,
+    "committeeConsensusVerified": false,
+    "attempts": 1
+  },
+  "earlierLocalVerification": {
+    "targetedDirectTestsPassed": 15,
+    "glsim": "Unsigned replay passed with scripted model responses.",
+    "details": "../docs/SEMANTIC-RELIABILITY.md"
+  },
+  "feeEstimate": {
+    "basis": "Archived Clarke SDK fee and EVM gas quotes, current 10000000 wei gas price, and allowance for the three completion writes. GEN reserved up front includes deposits. Unused deposit may be refunded. Refresh per-action quotes before signing.",
+    "freshExistingHandoff": {
+      "writes": 3,
+      "GEN": "0.00909"
+    },
+    "existingRecoveryThroughCompletion": {
+      "writes": 6,
+      "A": 3,
+      "B": 3,
+      "GENApproximateRange": [
+        "0.01815",
+        "0.01827"
+      ]
+    },
+    "patchedCompleteDemo": {
+      "writes": 16,
+      "A": 10,
+      "B": 6,
+      "GENApproximateRange": [
+        "0.04856",
+        "0.04868"
+      ]
+    },
+    "separateManualFinalization": {
+      "condition": "Only if automatic finalization does not occur and the relevant decisions are eligible.",
+      "historicalExampleGEN": "0.00001169934",
+      "quoteEvidence": "clarke-first-batch-quote.json"
+    }
+  },
+  "finalityDependencies": [
+    "Check successful execution, consensus and dependent state on the accepted view before dependent writes.",
+    "Require finalized Atlas task authority before dispatching Atlas on a new deployment.",
+    "Require finalized compatible Sable authority at epoch 2 and unchanged checkpoint 1 before dispatching Sable.",
+    "Read finalized completion at epoch 2 with all accepted artifact commitments, including the preserved discovery digest."
+  ],
+  "recommendation": "Current evidence does not justify another known-risk paid attempt on the existing version. A new deployment is required to run the fix on Clarke. Keep it gated on owner approval and a usable model-backed preflight when available, then verify real consensus before committing to completion.",
+  "signedTransactions": 0,
+  "onchainDeployments": 0,
+  "publishingActions": 0
+}

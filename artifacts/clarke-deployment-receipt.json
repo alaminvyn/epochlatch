@@ -1,0 +1,31 @@
+{
+  "evmHash": "0x9029baaed1d7727fb0fc069027cac7fba86533c538ff87b8ad0748a7eac4d59a",
+  "genlayerId": "0x11e5ced489558da7154cba36095dd9313a54bc7b25f7e474aef07ed6ded4b1ad",
+  "evmStatus": "success",
+  "block": "1257826",
+  "gasUsed": "15810811",
+  "effectiveGasPrice": "10000000",
+  "from": "0xf6dbf59ccaa56d044c3e7bb72a136b96c277d52b",
+  "to": "0xa44222e0bedab12329557499ae6e555b1c9d02ee",
+  "contract": "0xBF44d2db8A7805F479781A8eAD196cc4BE5085cD",
+  "status": "ACCEPTED",
+  "execution": "FINISHED_WITH_RETURN",
+  "consensus": "MAJORITY_AGREE",
+  "successful": true,
+  "stage": {
+    "storedStatus": "Accepted",
+    "storedStatusCode": 5,
+    "projectedStatus": "Accepted",
+    "projectedStatusCode": 5,
+    "resolutionAction": "NoOp",
+    "resolutionActionCode": 0,
+    "resolutionSource": "FullReveal",
+    "resolutionSourceCode": 6,
+    "decisionId": "1",
+    "decisionActive": true,
+    "evaluatedAt": 1798364440,
+    "executionGeneration": "1"
+  },
+  "protocol": "epochlatch/1",
+  "runtimeView": "latest-nonfinal"
+}

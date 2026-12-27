@@ -1,0 +1,107 @@
+{
+  "receiptOutputs": [
+    {
+      "id": "0x181c579cbc09a114f186af21043b0450c2e66c95c2abd3948200cc9776665c5d",
+      "status": 5,
+      "leaderExecution": 1,
+      "consensus": 1,
+      "outputs": [
+        {
+          "resultCode": 0,
+          "output": {
+            "axes": {
+              "continuity": "FAIL",
+              "output": "FAIL",
+              "requirements": "FAIL"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "0x44a2b2ad6db107032a4bcec142eecc5cb6a64b9dfb8efef9fe89b2e03d7a364b",
+      "status": 6,
+      "leaderExecution": 1,
+      "consensus": 5,
+      "outputs": [
+        {
+          "resultCode": 0,
+          "output": {
+            "axes": {
+              "continuity": "PASS",
+              "output": "PASS",
+              "requirements": "PASS"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "0xd869836e494e74f58a16aeacad253c8861d4f02848f0000a286761b20664ac83",
+      "status": 5,
+      "leaderExecution": 1,
+      "consensus": 1,
+      "outputs": [
+        {
+          "resultCode": 0,
+          "output": {
+            "axes": null
+          }
+        }
+      ]
+    }
+  ],
+  "preAppealSnapshot": {
+    "block": "1258473",
+    "id": "0x44a2b2ad6db107032a4bcec142eecc5cb6a64b9dfb8efef9fe89b2e03d7a364b",
+    "status": 6,
+    "consensus": 5,
+    "outputs": [
+      {
+        "resultCode": 0,
+        "output": {
+          "axes": {
+            "continuity": "PASS",
+            "output": "PASS",
+            "requirements": "PASS"
+          }
+        }
+      }
+    ]
+  },
+  "deployedSourceSha256": "ec598d4acda7ef353dea28a74dd5b604216dc9acc0691bc3ecc75e81e779a74e",
+  "lifecycle": {
+    "original": {
+      "storedStatus": "Undetermined",
+      "storedStatusCode": 6,
+      "projectedStatus": "Undetermined",
+      "projectedStatusCode": 6,
+      "resolutionAction": "NoOp",
+      "resolutionActionCode": 0,
+      "resolutionSource": "FullReveal",
+      "resolutionSourceCode": 6,
+      "decisionId": "2",
+      "decisionActive": true,
+      "evaluatedAt": 1798368621,
+      "executionGeneration": "2"
+    },
+    "recovery": {
+      "storedStatus": "Accepted",
+      "storedStatusCode": 5,
+      "projectedStatus": "Accepted",
+      "projectedStatusCode": 5,
+      "resolutionAction": "NoOp",
+      "resolutionActionCode": 0,
+      "resolutionSource": "FullReveal",
+      "resolutionSourceCode": 6,
+      "decisionId": "1",
+      "decisionActive": true,
+      "evaluatedAt": 1798368621,
+      "executionGeneration": "1"
+    }
+  },
+  "canAppeal": {
+    "original": true,
+    "recovery": true
+  }
+}

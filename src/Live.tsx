@@ -72,7 +72,7 @@ function formatGen(value: bigint) {
   return fraction ? `${whole}.${fraction}` : String(whole);
 }
 
-export function Live() {
+export function Live({ transactionsOnHold }: { transactionsOnHold: boolean }) {
   const [query, setQuery] = useState(defaultTask);
   const [agentQuery, setAgentQuery] = useState('');
   const [revision, setRevision] = useState('');
@@ -188,7 +188,7 @@ export function Live() {
 
   async function estimate(event: FormEvent) {
     event.preventDefault();
-    if (flight.current || pending) return;
+    if (transactionsOnHold || flight.current || pending) return;
     flight.current = true;
     setBusy(true);
     setQuote(null);
@@ -203,7 +203,7 @@ export function Live() {
   }
 
   async function sign() {
-    if (!quote || flight.current || pending) return;
+    if (transactionsOnHold || !quote || flight.current || pending) return;
     const selected = quote;
     const selectedMethod = selected.tx.kind === 'write' ? selected.tx.method as Method : method;
     const subject = String(selected.tx.args?.[0]);
@@ -290,11 +290,12 @@ export function Live() {
   const explorer = currentId && statusExplorer(currentId);
   return <>
     <div className="page-title"><div className="eyebrow">GENLAYER RPC</div><h1>Live network</h1>
-      <p>Read the finalized contract or prepare a test-wallet transaction.</p></div>
+      <p>Read finalized task authority and verify existing GenLayer transactions.</p></div>
     <section className="card live-banner"><span className="heading-icon"><Radio size={18} /></span>
       <div><h2>{network ? network.name : 'Unknown configured network'}</h2>
         <p>{enabled ? `Chain ${network && network.chain.id} · ${contractAddress}` : 'Live state unavailable. No approved deployment address is configured.'}</p></div>
-      {!enabled && <a className="button secondary" href="#reviewer">Open reviewer mode <ArrowRight size={16} /></a>}
+      {transactionsOnHold && <span className="event-tag warning hold-tag">Transactions on hold</span>}
+      {!enabled && <a className="button secondary" href="#verification">See verification evidence <ArrowRight size={16} /></a>}
     </section>
     {enabled && <div className="live-grid">
       <section className="card live-card"><h2>Finalized task</h2>
@@ -331,7 +332,7 @@ export function Live() {
       </section>
       <section className="card live-card">
         <div className="card-heading"><span className="heading-icon"><WalletIcon size={17} /></span><h2>Wallet transaction</h2></div>
-        <form onSubmit={estimate}>
+        {transactionsOnHold ? <p>Wallet submissions are on hold. Receipt tracking remains available.</p> : <form onSubmit={estimate}>
           <fieldset disabled={busy || !!pending}>
             <label htmlFor="write-method">Contract method</label><select id="write-method" value={method}
               onChange={event => { setMethod(event.target.value as Method); setValues([query]); setQuote(null); }}>
@@ -350,8 +351,8 @@ export function Live() {
             })}
             <button className="button primary" type="submit">Get live fee quote <ArrowRight size={16} /></button>
           </fieldset>
-        </form>
-        {quote && <div className="quote"><strong>{formatGen(quote.quote.feeValue)} GEN deposit</strong>
+        </form>}
+        {!transactionsOnHold && quote && <div className="quote"><strong>{formatGen(quote.quote.feeValue)} GEN deposit</strong>
           <p>{quote.quote.source === 'developer' ? 'Measured allocation' : 'Live network allocation'} · {quote.quote.verification.status} · EVM gas additional</p>
           <p><code>{quote.account}</code></p><button className="button primary" disabled={busy} onClick={sign}>Open wallet confirmation <ArrowRight size={16} /></button></div>}
         {pending && <div className="quote">

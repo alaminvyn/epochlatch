@@ -1,0 +1,79 @@
+{
+  "checkedAt": "2026-12-27T11:10:58.276Z",
+  "environment": "Hosted GenLayer Studio (Studionet SDK preset)",
+  "endpoint": "https://studio.genlayer.com/api",
+  "method": "sim_call",
+  "simulationType": "deploy",
+  "httpStatus": 200,
+  "rpcAttempts": 1,
+  "execution": "SUCCESS",
+  "executionMode": "leader",
+  "committeeConsensus": false,
+  "publicTestnetConsensus": false,
+  "signedOrBroadcastTransactions": 0,
+  "pendingTransactions": 0,
+  "inputs": {
+    "patchSha256": "58de87af75712dbd24c04f48827ac9987d1419c45f4073db4237069d303209eb",
+    "harnessSha256": "53423debb6cca8f79d5f9a1306a07bc4efa6c1fdabd7c16ab9c5512af9eab3a5",
+    "checkpoint": "1bcb3b57cd64a032caf0cac1b7f2df8c43a8a0650d47430172de5fdd933d672e",
+    "artifactDigest": "ca9238f17318e5d50e7d1583f03484ca0a9dbe7300e80e1d717149c62f2769a2",
+    "offerIds": [
+      "relay-offer",
+      "sable-continuity-v2"
+    ]
+  },
+  "fixtureSources": {
+    "requirementsAndCheckpoint": "clarke-write-07-receipt.json",
+    "relayAcceptance": "clarke-write-09-receipt.json",
+    "sableAcceptance": "clarke-write-recovery-2-receipt.json",
+    "manifests": "../public/reviewer-evidence.json"
+  },
+  "scope": [
+    "The temporary constructor applied the actual Atlas manifest, task, and checkpoint methods and confirmed the full checkpoint matched the archived accepted record.",
+    "Public successor manifests and previously accepted offer evidence were staged within the temporary constructor. The patched propose and evaluate methods ran unchanged.",
+    "Studio invoked its configured model through GenVM. No model mocks or scripted replies were supplied. This was one leader execution with two semantic assessments.",
+    "Both evaluations preserved the complete serialized checkpoint record, the checkpoint sequence and digest, and its discovery artifact commitment."
+  ],
+  "modelTokenAccounting": {
+    "node-0x5e880d85a70De78dDEf86236d57c42e73F560615/policy:prd-gpt-6.1-sol": {
+      "input": 2047,
+      "output": 1222,
+      "total": 3269
+    }
+  },
+  "rawEquivalenceOutputsBase64": {
+    "0": "AA4EYXhlcx4KY29udGludWl0eSRQQVNTBm91dHB1dCRGQUlMDHJlcXVpcmVtZW50cyRGQUlM",
+    "1": "AA4EYXhlcx4KY29udGludWl0eSRQQVNTBm91dHB1dCRQQVNTDHJlcXVpcmVtZW50cyRQQVNT"
+  },
+  "stdout": "EPOCHLATCH_STUDIO_CHECKPOINT 1bcb3b57cd64a032caf0cac1b7f2df8c43a8a0650d47430172de5fdd933d672e\nEPOCHLATCH_STUDIO_RESULT {\"agent\":\"relay\",\"axes\":{\"continuity\":\"PASS\",\"output\":\"FAIL\",\"requirements\":\"FAIL\"},\"checkpoint\":\"1bcb3b57cd64a032caf0cac1b7f2df8c43a8a0650d47430172de5fdd933d672e\",\"checkpointPreserved\":true,\"decision\":\"INCOMPATIBLE\",\"epoch\":1,\"holder\":\"atlas\",\"route\":\"SEMANTIC_CONSENSUS\"}\nEPOCHLATCH_STUDIO_RESULT {\"agent\":\"sable\",\"axes\":{\"continuity\":\"PASS\",\"output\":\"PASS\",\"requirements\":\"PASS\"},\"checkpoint\":\"1bcb3b57cd64a032caf0cac1b7f2df8c43a8a0650d47430172de5fdd933d672e\",\"checkpointPreserved\":true,\"decision\":\"COMPATIBLE\",\"epoch\":2,\"holder\":\"sable\",\"route\":\"SEMANTIC_CONSENSUS\"}\n",
+  "results": [
+    {
+      "agent": "relay",
+      "axes": {
+        "continuity": "PASS",
+        "output": "FAIL",
+        "requirements": "FAIL"
+      },
+      "checkpoint": "1bcb3b57cd64a032caf0cac1b7f2df8c43a8a0650d47430172de5fdd933d672e",
+      "checkpointPreserved": true,
+      "decision": "INCOMPATIBLE",
+      "epoch": 1,
+      "holder": "atlas",
+      "route": "SEMANTIC_CONSENSUS"
+    },
+    {
+      "agent": "sable",
+      "axes": {
+        "continuity": "PASS",
+        "output": "PASS",
+        "requirements": "PASS"
+      },
+      "checkpoint": "1bcb3b57cd64a032caf0cac1b7f2df8c43a8a0650d47430172de5fdd933d672e",
+      "checkpointPreserved": true,
+      "decision": "COMPATIBLE",
+      "epoch": 2,
+      "holder": "sable",
+      "route": "SEMANTIC_CONSENSUS"
+    }
+  ]
+}

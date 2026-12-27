@@ -1,0 +1,20 @@
+{
+  "address": "0xBF44d2db8A7805F479781A8eAD196cc4BE5085cD",
+  "task": "docs-brief-042",
+  "expectedCheckpoint": "1bcb3b57cd64a032caf0cac1b7f2df8c43a8a0650d47430172de5fdd933d672e",
+  "checkedAt": "2026-12-27T10:57:59.675Z",
+  "sourceTransmitted": false,
+  "modelInvoked": false,
+  "state": {
+    "epoch": 1,
+    "holder": "atlas",
+    "checkpoint": "1bcb3b57cd64a032caf0cac1b7f2df8c43a8a0650d47430172de5fdd933d672e",
+    "status": "OPEN"
+  },
+  "simulation": {
+    "method": "propose_handoff",
+    "returned": null,
+    "successful": true
+  },
+  "simulatedProposalAbsent": true
+}
